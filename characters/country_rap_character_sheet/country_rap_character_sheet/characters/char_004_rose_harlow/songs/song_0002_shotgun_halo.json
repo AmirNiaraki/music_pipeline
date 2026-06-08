@@ -1,0 +1,42 @@
+{
+  "song_id": "song_0002_shotgun_halo",
+  "character_name": "Rose Harlow",
+  "title": "Shotgun Halo",
+  "description_prompt": "A cinematic outlaw country rap song about a dangerous, angelic-but-untamed woman with a halo made of dust, headlights, and trouble. Verses should be rhythmic and aggressive; the hook should be gritty, melodic, and stadium-ready.",
+  "style_prompt": "Southern hip-hop fusion, dark swamp rock, fearless female vocals, rhythmic country rap verses, powerful anthemic chorus, heavy stomping beat, distorted acoustic riffs, slide guitar, raw rebellious energy, dirty outlaw rap, cinematic night-road atmosphere.",
+  "lyrics": "[Verse 1]\nShe rolled in late with the moon cut low\nDust on her lashes and a shotgun halo\nSaints don't stare when the wild ones pass\nThey just lock the door and raise their glass\n\nHer boots hit time like a snare drum crack\nGold cross swinging on a midnight black\nShe got scripture scars and a rebel code\nA little bit heaven on a hellbound road\n\n[Pre-Chorus]\nDon't call her trouble if you lit the flame\nDon't ask for mercy while you say her name\n\n[Chorus]\nShotgun halo, bright in the dark\nFire in her mouth, thunder in her heart\nShe don't need wings, she don't need saving\nShe got a dirty crown and the whole ground shaking\nShotgun halo, dust and chrome\nAin't no cage ever felt like home\nShe sings like smoke, she moves like rain\nRose Harlow riding through the flame\n\n[Verse 2]\nTrap hats ticking like a rattlesnake tail\nBassline heavy as a county jail\nSlide guitar bends when she starts to speak\nEvery strong man there gets weak\n\nShe don't chase love and she don't chase fame\nShe leaves both burning in a rearview frame\nIf you see that glow by the old tree line\nBetter make your peace, better step aside\n\n[Bridge]\nThey made her a warning, she made it a crown\nThey called her fallen, she burned it down\n\n[Final Chorus]\nShotgun halo, bright in the dark\nFire in her mouth, thunder in her heart\nShe don't need wings, she don't need saving\nShe got a dirty crown and the whole ground shaking\nShotgun halo, dust and chrome\nAin't no cage ever felt like home\nShe sings like smoke, she moves like rain\nRose Harlow riding through the flame\n\n[Outro]\nSome halos shine, some halos blaze\nHers leaves smoke on the highway\n",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nShe rolled in late with the moon cut low\nDust on her lashes and a shotgun halo\nSaints don't stare when the wild ones pass\nThey just lock the door and raise their glass\n\nHer boots hit time like a snare drum crack\nGold cross swinging on a midnight black\nShe got scripture scars and a rebel code\nA little bit heaven on a hellbound road\n\n[Pre-Chorus]\nDon't call her trouble if you lit the flame\nDon't ask for mercy while you say her name\n\n[Chorus]\nShotgun halo, bright in the dark\nFire in her mouth, thunder in her heart\nShe don't need wings, she don't need saving\nShe got a dirty crown and the whole ground shaking\nShotgun halo, dust and chrome\nAin't no cage ever felt like home\nShe sings like smoke, she moves like rain\nRose Harlow riding through the flame\n\n[Verse 2]\nTrap hats ticking like a rattlesnake tail\nBassline heavy as a county jail\nSlide guitar bends when she starts to speak\nEvery strong man there gets weak\n\nShe don't chase love and she don't chase fame\nShe leaves both burning in a rearview frame\nIf you see that glow by the old tree line\nBetter make your peace, better step aside\n\n[Bridge]\nThey made her a warning, she made it a crown\nThey called her fallen, she burned it down\n\n[Final Chorus]\nShotgun halo, bright in the dark\nFire in her mouth, thunder in her heart\nShe don't need wings, she don't need saving\nShe got a dirty crown and the whole ground shaking\nShotgun halo, dust and chrome\nAin't no cage ever felt like home\nShe sings like smoke, she moves like rain\nRose Harlow riding through the flame\n\n[Outro]\nSome halos shine, some halos blaze\nHers leaves smoke on the highway\n",
+      "prompt": "Southern hip-hop fusion, dark swamp rock, fearless female vocals, rhythmic country rap verses, powerful anthemic chorus, heavy stomping beat, distorted acoustic riffs, slide guitar, raw rebellious energy, dirty outlaw rap, cinematic night-road atmosphere.",
+      "vocal_id": "<set_rose_harlow_vocal_id_here>",
+      "reference_id": "<optional_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Create or select Rose Harlow's vocal_id from an original legally usable female country-rap vocal sample.",
+    "step_2": "Send this song JSON's lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate 4 candidates and save them in the candidates directory.",
+    "step_4": "Choose the take with the most consistent bold, raspy, fearless female voice.",
+    "step_5": "Save accepted audio and update accepted_audio path.",
+    "step_6": "Use the final lyrics and accepted audio to generate a lyric video."
+  },
+  "paths": {
+    "song_json": "characters/char_004_rose_harlow/songs/song_0002_shotgun_halo.json",
+    "candidates_dir": "characters/char_004_rose_harlow/songs/song_0002_shotgun_halo_candidates/",
+    "accepted_audio": "characters/char_004_rose_harlow/songs/song_0002_shotgun_halo_accepted.mp3",
+    "final_video": "characters/char_004_rose_harlow/songs/song_0002_shotgun_halo_final.mp4"
+  },
+  "qa_checklist": [
+    "Female vocal sounds bold, raspy, confident, and consistent with Rose Harlow.",
+    "Verses have rhythmic aggressive country-rap delivery.",
+    "Hook is gritty, melodic, memorable, and powerful.",
+    "Production includes 808 bass/trap percussion plus dark country guitars.",
+    "Mood stays rebellious, cinematic, and unapologetic.",
+    "Avoids pop sweetness, comedy-country, and clean Nashville gloss."
+  ]
+}

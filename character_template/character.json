@@ -1,0 +1,25 @@
+{
+  "name": "Character Name",
+  "description": "One paragraph — who this character is and what their music should feel like. Be specific about their world, their occupation, their wound, their mythology. End with what the songs should feel like emotionally.",
+  "style": {
+    "description": "Full Mureka style prompt. Include: genre label, vocal type (gender/age/texture), tempo range in BPM, instrumentation list, production style, mood adjectives, and what to avoid. This is sent verbatim to Mureka for every song — keep it stable across the character's catalog."
+  },
+  "songs": [
+    {
+      "title": "First Song Title",
+      "description_prompt": "One paragraph lyric brief. Name the specific story or emotional angle this song takes. Reference the character's world with concrete images (places, objects, people, events). End with what the listener should feel or take away. Do NOT describe the song structure — that gets decided during writing."
+    },
+    {
+      "title": "Second Song Title",
+      "description_prompt": "Another lyric brief from a different angle. Each song in the list should approach the character from a distinct angle — different story, different speaker, different emotional register."
+    },
+    {
+      "title": "Third Song Title",
+      "description_prompt": "Add as many song entries as you want. The pipeline generates one song JSON per entry. You can add new entries at any time and regenerate only the new ones."
+    }
+  ],
+  "sonic_identity": {
+    "vocal_id": null,
+    "_note": "After approving a first Mureka candidate, run --create-vocal-clone to get a vocal_id and paste it here. All future songs will lock to this voice."
+  }
+}

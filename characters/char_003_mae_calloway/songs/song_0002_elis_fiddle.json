@@ -1,0 +1,42 @@
+{
+  "song_id": "char_003_mae_calloway_song_0002",
+  "character_name": "Mae Calloway",
+  "title": "Eli’s Fiddle",
+  "source_description_prompt": "Write a sparse dark folk-country song about Mae’s late husband’s fiddle hanging on the wall after the mine took him. Keep the grief specific and physical: dust on strings, kitchen light, children sleeping, church silence, and music that no longer knows whose hands it belongs to.",
+  "style_prompt": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing. Song-specific direction: Write a sparse dark folk-country song about Mae’s late husband’s fiddle hanging on the wall after the mine took him. Keep the grief specific and physical: dust on strings, kitchen light, children sleeping, church silence, and music that no longer knows whose hands it belongs to. Keep the voice consistent with Mae Calloway.",
+  "lyrics": "[Verse 1]\nEli's fiddle hangs above the stove\nDust on the strings, bow gone dry\nKitchen light cuts a line across the wood\nLike a coal seam under a winter sky\n\n[Chorus]\nIt don't know whose hands it's waiting for\nIt don't know why the house got still\nThe mine took Eli in the morning\nAnd left me the sound it couldn't kill\n\n[Verse 2]\nChildren sleeping in the back room dark\nChurch folks whispering through the screen\nI put his boots beside the door\nAs if want could change a thing\n\n[Chorus]\nIt don't know whose hands it's waiting for\nIt don't know why the house got still\nThe mine took Eli in the morning\nAnd left me the sound it couldn't kill\n\n[Bridge]\nI tried one note on a Sunday night\nIt shook like a bird in my hand\nNot music, not prayer, not goodbye\nJust the shape of a missing man\n\n[Final Verse]\nNow the varnish cracks and the babies are grown\nThe church is closed and the road washed thin\nSome days I dust it, some days I don't\nEither way he comes back in\n\n[Outro]\nEli's fiddle hangs above the stove\nQuiet has a voice of its own.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nEli's fiddle hangs above the stove\nDust on the strings, bow gone dry\nKitchen light cuts a line across the wood\nLike a coal seam under a winter sky\n\n[Chorus]\nIt don't know whose hands it's waiting for\nIt don't know why the house got still\nThe mine took Eli in the morning\nAnd left me the sound it couldn't kill\n\n[Verse 2]\nChildren sleeping in the back room dark\nChurch folks whispering through the screen\nI put his boots beside the door\nAs if want could change a thing\n\n[Chorus]\nIt don't know whose hands it's waiting for\nIt don't know why the house got still\nThe mine took Eli in the morning\nAnd left me the sound it couldn't kill\n\n[Bridge]\nI tried one note on a Sunday night\nIt shook like a bird in my hand\nNot music, not prayer, not goodbye\nJust the shape of a missing man\n\n[Final Verse]\nNow the varnish cracks and the babies are grown\nThe church is closed and the road washed thin\nSome days I dust it, some days I don't\nEither way he comes back in\n\n[Outro]\nEli's fiddle hangs above the stove\nQuiet has a voice of its own.",
+      "prompt": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing. Song-specific direction: Write a sparse dark folk-country song about Mae’s late husband’s fiddle hanging on the wall after the mine took him. Keep the grief specific and physical: dust on strings, kitchen light, children sleeping, church silence, and music that no longer knows whose hands it belongs to. Keep the voice consistent with Mae Calloway.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_003_mae_calloway/songs/song_0002_elis_fiddle.json",
+    "lyrics_txt": "characters/char_003_mae_calloway/songs/song_0002_elis_fiddle_lyrics.txt",
+    "candidates_dir": "characters/char_003_mae_calloway/songs/song_0002_elis_fiddle_candidates/",
+    "accepted_audio": "characters/char_003_mae_calloway/songs/song_0002_elis_fiddle_accepted.mp3",
+    "final_video": "characters/char_003_mae_calloway/songs/song_0002_elis_fiddle_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ]
+}

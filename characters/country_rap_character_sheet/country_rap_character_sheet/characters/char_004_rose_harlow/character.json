@@ -1,0 +1,30 @@
+{
+  "character_id": "char_004",
+  "name": "Rose Harlow",
+  "description": "Rose Harlow is a fearless southern outlaw voice: rebellious, unapologetic, sharp-tongued, and cinematic. hard rap with hip-hop confidence.",
+  "style": {
+    "description": "Outlaw country rap, dark country, and southern hip-hop fusion. Aggressive rhythmic country-rap verses, gritty melodic hooks, fearless female vocals, deep 808 bass, sharp trap hi-hats, heavy kicks, stomping drums, brooding acoustic guitar, slide guitar riffs, swampy overdriven electric accents, cinematic southern gothic atmosphere, polished heavy mix, rebellious and hard-hitting mood. Tempo generally mid to fast, around 82-96 BPM half-time or 150-190 BPM double-time trap pulse. Keep vocals bold, raspy, confident, and raw; avoid pop sweetness, clean Nashville polish, comedy country, and EDM drops."
+  },
+  "songs": [
+    {
+      "title": "No Apologies in the Mud",
+      "description_prompt": "A hard-hitting dark country rap anthem about Rose refusing to apologize for surviving rough roads, dirty deals, and people who underestimated her. The song should feel like boots in the mud, bass in the chest, and a woman walking away from judgment with total confidence.",
+      "song_json": "songs/song_0001_no_apologies_in_the_mud.json"
+    },
+    {
+      "title": "Shotgun Halo",
+      "description_prompt": "A cinematic outlaw country rap song about a dangerous, angelic-but-untamed woman with a halo made of dust, headlights, and trouble. Verses should be rhythmic and aggressive; the hook should be gritty, melodic, and stadium-ready.",
+      "song_json": "songs/song_0002_shotgun_halo.json"
+    },
+    {
+      "title": "Blacktop Queen",
+      "description_prompt": "A southern hip-hop dark country track about Rose owning the highway at night, running from small-town limits, false friends, and old rules. The song should mix fast rhythmic vocal delivery with a powerful defiant chorus over 808s, trap hats, stomp percussion, and swamp guitar.",
+      "song_json": "songs/song_0003_blacktop_queen.json"
+    },
+    {
+      "title": "I don't give a fuck",
+      "description_prompt": "Cinematic dark country, modern heavy beats, dark trap rap, southern gothic, fast rhythmic vocal delivery, raspy and bold, heavy bassline, swampy guitar licks, defiant, no apologies, stadium-ready mix",
+      "song_json": "songs/song_0004.json"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "song_id": "char_003_mae_calloway_song_0001",
+  "character_name": "Mae Calloway",
+  "title": "What the Mountain Keeps",
+  "source_description_prompt": "Write a slow Appalachian gothic folk song from Mae Calloway’s perspective about the mountain remembering what people try to bury. Use the hill, hollow, mine shaft, cold ground, porch boards, and the sense that staying is its own form of testimony.",
+  "style_prompt": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing. Song-specific direction: Write a slow Appalachian gothic folk song from Mae Calloway’s perspective about the mountain remembering what people try to bury. Use the hill, hollow, mine shaft, cold ground, porch boards, and the sense that staying is its own form of testimony. Keep the voice consistent with Mae Calloway.",
+  "lyrics": "[Verse 1]\nThe hill don't speak but it knows my name\nKnows the porch board loose by the kitchen frame\nKnows where the frost gets under the door\nKnows what I carried and couldn't no more\n\n[Chorus]\nWhat the mountain keeps, it keeps down deep\nUnder cold ground, under root, under sleep\nYou can bury a sorrow, you can salt it with rain\nBut what the mountain keeps comes home again\n\n[Verse 2]\nThe mine shaft black as a Sunday coat\nSwallowed the morning and cleared its throat\nMen went down with their lunch pails full\nThe hollow came back with a church bell pulled\n\n[Chorus]\nWhat the mountain keeps, it keeps down deep\nUnder cold ground, under root, under sleep\nYou can bury a sorrow, you can salt it with rain\nBut what the mountain keeps comes home again\n\n[Bridge]\nI stayed on the ridge when the others sold\nKept beans in the garden, kept fire in the cold\nNot brave, not holy, not healed, not free\nJust the only one left to tell what it seen\n\n[Final Verse]\nPorch boards remember the weight of boots\nThe apple tree bends with a widow's truth\nI sing to the hollow when the daylight leaves\nNot for comfort — for what it keeps\n\n[Outro]\nCold ground, patient ground\nHold him gentle where you found him.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nThe hill don't speak but it knows my name\nKnows the porch board loose by the kitchen frame\nKnows where the frost gets under the door\nKnows what I carried and couldn't no more\n\n[Chorus]\nWhat the mountain keeps, it keeps down deep\nUnder cold ground, under root, under sleep\nYou can bury a sorrow, you can salt it with rain\nBut what the mountain keeps comes home again\n\n[Verse 2]\nThe mine shaft black as a Sunday coat\nSwallowed the morning and cleared its throat\nMen went down with their lunch pails full\nThe hollow came back with a church bell pulled\n\n[Chorus]\nWhat the mountain keeps, it keeps down deep\nUnder cold ground, under root, under sleep\nYou can bury a sorrow, you can salt it with rain\nBut what the mountain keeps comes home again\n\n[Bridge]\nI stayed on the ridge when the others sold\nKept beans in the garden, kept fire in the cold\nNot brave, not holy, not healed, not free\nJust the only one left to tell what it seen\n\n[Final Verse]\nPorch boards remember the weight of boots\nThe apple tree bends with a widow's truth\nI sing to the hollow when the daylight leaves\nNot for comfort — for what it keeps\n\n[Outro]\nCold ground, patient ground\nHold him gentle where you found him.",
+      "prompt": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing. Song-specific direction: Write a slow Appalachian gothic folk song from Mae Calloway’s perspective about the mountain remembering what people try to bury. Use the hill, hollow, mine shaft, cold ground, porch boards, and the sense that staying is its own form of testimony. Keep the voice consistent with Mae Calloway.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_003_mae_calloway/songs/song_0001_what_the_mountain_keeps.json",
+    "lyrics_txt": "characters/char_003_mae_calloway/songs/song_0001_what_the_mountain_keeps_lyrics.txt",
+    "candidates_dir": "characters/char_003_mae_calloway/songs/song_0001_what_the_mountain_keeps_candidates/",
+    "accepted_audio": "characters/char_003_mae_calloway/songs/song_0001_what_the_mountain_keeps_accepted.mp3",
+    "final_video": "characters/char_003_mae_calloway/songs/song_0001_what_the_mountain_keeps_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ]
+}

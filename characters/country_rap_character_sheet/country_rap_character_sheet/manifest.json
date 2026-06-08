@@ -1,0 +1,12 @@
+{
+  "project": "country_rap_character_sheet",
+  "schema": "minimal character JSON + generated song JSONs",
+  "characters": [
+    {
+      "character_id": "char_004",
+      "name": "Rose Harlow",
+      "character_json": "characters/char_004_rose_harlow/character.json",
+      "song_count": 3
+    }
+  ]
+}

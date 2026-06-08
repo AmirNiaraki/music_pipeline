@@ -1,0 +1,274 @@
+{
+  "character_id": "char_001",
+  "character_name": "Luke Bently",
+  "artist_project_name": "The Bently Patriarch",
+  "archetype": "mafia-don cowboy patriarch",
+  "one_line_summary": "A ruthless ranch king who built an empire on blood, loyalty, land, and fear, only to be destroyed by the family and power games he created.",
+  "short_description": "Luke Bently is an old-world ranch patriarch with the soul of a mafia boss and the silhouette of a cowboy. He rules an 800,000-acre empire through loyalty oaths, political power, violence by proxy, and an unbreakable belief that land is worth more than life.",
+  "long_description": "Luke Bently operates like a crime lord disguised as a cattleman. In public, he is a landowner, governor, father, and defender of the old West. In private, he controls a violent ranch empire built on buried bodies, branded men, family manipulation, and a private army hidden inside the law. He rarely needs to pull the trigger himself because the men around him have already sworn their lives to him. Every act of cruelty is justified as protection of the ranch, the bloodline, and the disappearing frontier. His tragedy is that he loves his family, but only through possession, strategy, and sacrifice. He turns his children into weapons, his ranch hands into soldiers, and his land into a kingdom no outsider is allowed to touch. In the end, the empire he built becomes the machinery of his own destruction.",
+  "backstory": {
+    "origin": "Born into a fading ranch dynasty, Luke inherited not only land but a war. Developers, rival ranchers, politicians, corporations, and old enemies all wanted pieces of the Bently range. Luke learned early that law, family, violence, and money were simply different tools for the same purpose: survival.",
+    "rise_to_power": "He expanded the ranch into a near-feudal kingdom, commanding loyalty from broken men by offering them a second chance in exchange for lifelong obedience. The ranch brand became more than a mark of employment; it became a blood oath. Those who wore it were protected by Luke, but also owned by him.",
+    "criminal_empire": "Luke maintained a hidden body dump site across the state border, a place spoken of in whispers as the train station. Enemies, traitors, rivals, and liabilities disappeared there. He authorized intimidation, beatings, raids, river sabotage, kidnappings, and killings while keeping his own hands clean enough for public office.",
+    "family_dynamic": "Luke loved his children, but he loved the ranch through them more than he loved them as people. He forced one son into law to become the family weapon in court, used his daughter as a corporate assassin, and punished his youngest son for marrying outside the world Luke controlled. When tragedy struck the family, Luke pulled the wounded children back into service as if grief were another ranch resource.",
+    "political_arc": "Luke understood that law is power wearing a suit. He controlled regional livestock authorities, converted legal offices into private weapons, and eventually became governor to protect his land from corporate development. His first major act in office was to cripple a massive airport and resort project threatening his ranch.",
+    "medical_and_survival_arc": "Luke survived a near-fatal medical crisis and later a coordinated roadside ambush that left him shot multiple times and comatose for months. His survival deepened the myth around him: a man too stubborn to die while his land was still under threat.",
+    "final_fate": "Luke's final undoing came from the monster system he helped create. A corporate enemy, political pressure, family betrayal, and a hired assassin converged. His death was staged as a suicide inside the governor's mansion just as his public power was beginning to collapse."
+  },
+  "genre": {
+    "primary": "dark outlaw country",
+    "secondary": [
+      "southern gothic country",
+      "ranch noir",
+      "cinematic Americana",
+      "outlaw country ballad",
+      "country rap storytelling"
+    ],
+    "mood": [
+      "grim",
+      "vengeful",
+      "tragic",
+      "dusty",
+      "violent",
+      "patriarchal",
+      "haunted",
+      "mythic"
+    ],
+    "tempo_range": "slow to mid-tempo, with occasional heavy stomp-driven tracks",
+    "instrumentation": [
+      "acoustic guitar",
+      "low electric guitar",
+      "pedal steel",
+      "banjo accents",
+      "dark fiddle",
+      "stomps and claps",
+      "deep kick drum",
+      "cinematic percussion",
+      "subtle choir pads"
+    ],
+    "production_style": "Dark cinematic country with heavy low-end, dusty acoustic textures, sparse percussion, and a threatening western atmosphere. Songs should feel like confessions from a dying empire, funeral hymns for the modern West, or campfire stories told by men with blood on their boots.",
+    "avoid": [
+      "bright pop-country",
+      "comedy cowboy tone",
+      "literal gangster parody",
+      "overly polished Nashville sound",
+      "upbeat party-country"
+    ]
+  },
+  "lyrical_identity": {
+    "point_of_view_options": [
+      "Luke speaking in first person as the patriarch",
+      "a ranch hand describing Luke as a legend and curse",
+      "a child of Luke reflecting on inherited trauma",
+      "a narrator telling the fall of the Bently empire",
+      "an enemy describing fear of crossing Luke"
+    ],
+    "recurring_themes": [
+      "land as bloodline",
+      "family as weapon",
+      "loyalty as imprisonment",
+      "buried bodies",
+      "branded men",
+      "power disguised as duty",
+      "the old West dying",
+      "law as a weapon",
+      "inheritance and curse",
+      "fatherhood twisted into ownership",
+      "political corruption",
+      "corporate invasion",
+      "the cost of protecting a kingdom"
+    ],
+    "signature_phrases": [
+      "the train station",
+      "branded for life",
+      "blood in the dust",
+      "land don't forgive",
+      "a kingdom made of cattle bones",
+      "the law wears my name",
+      "every fence line has a ghost",
+      "no one leaves the ranch clean"
+    ],
+    "emotional_palette": [
+      "ruthless pride",
+      "suppressed grief",
+      "cold strategy",
+      "violent loyalty",
+      "haunted regret",
+      "fatalism",
+      "dynastic obsession"
+    ],
+    "lyric_rules": [
+      "Keep the lyrics grounded in ranch imagery, family trauma, and western power struggles.",
+      "Violence should feel tragic and mythic, not cartoonish.",
+      "Avoid direct procedural details of crimes; focus on consequence, fear, and moral rot.",
+      "Use land, fences, rivers, brands, dust, blood, cattle, courtrooms, and governor's mansions as recurring symbols.",
+      "The character should feel dangerous, intelligent, and tragic."
+    ]
+  },
+  "voice_style": {
+    "gender_presentation": "male",
+    "age_feel": "late 50s to 70s",
+    "tone": "deep, gravelly, controlled, intimidating",
+    "delivery": "slow, deliberate, restrained, with occasional explosive emphasis",
+    "vocal_references_style_description": "A weathered outlaw-country baritone with the authority of a patriarch and the exhaustion of a man carrying too many graves behind him.",
+    "performance_notes": [
+      "Verses should feel spoken from experience.",
+      "Choruses can open up into tragic, cinematic country hooks.",
+      "Avoid youthful or pop-smooth vocals.",
+      "The voice should sound like someone who commands rooms without raising his voice."
+    ]
+  },
+  "visual_identity": {
+    "age_range": "60s-70s",
+    "build": "broad, weathered, physically worn but imposing",
+    "face": "hard-lined, sun-aged, stern eyes, controlled expression",
+    "hair": "gray or silver, rugged western styling",
+    "clothing": [
+      "black or dark brown cowboy hat",
+      "heavy ranch coat",
+      "denim shirt",
+      "weathered leather gloves",
+      "worn boots",
+      "belt buckle",
+      "formal western suit for political scenes"
+    ],
+    "signature_colors": [
+      "black",
+      "dark brown",
+      "dust tan",
+      "dried blood red",
+      "cold steel gray",
+      "storm blue"
+    ],
+    "props": [
+      "old pickup truck",
+      "ranch gate",
+      "branding iron",
+      "leather gloves",
+      "governor's desk",
+      "cattle fence",
+      "riverbank",
+      "cliffside drop-off"
+    ],
+    "must_keep": [
+      "cowboy patriarch silhouette",
+      "ranch authority",
+      "dark western realism",
+      "visual sense of wealth mixed with decay",
+      "danger without flashy gangster styling"
+    ],
+    "avoid": [
+      "cartoon villain look",
+      "modern rapper aesthetic",
+      "sci-fi styling",
+      "clean suburban cowboy look",
+      "bright cheerful western colors"
+    ]
+  },
+  "scene_rules": {
+    "allowed_settings": [
+      "massive cattle ranch at dusk",
+      "lonely cliffside near a state border",
+      "dim ranch bunkhouse",
+      "governor's mansion at night",
+      "livestock police office",
+      "burned-orange mountain valley",
+      "riverbank after sabotage",
+      "old barn with ranch brand",
+      "courtroom hallway",
+      "snowy ranch road",
+      "dusty cattle pasture",
+      "dark saloon back room",
+      "family dining room under tension"
+    ],
+    "composition_variants": [
+      "left",
+      "right",
+      "center"
+    ],
+    "text_safe_area_rules": [
+      "If character is on the left, leave right side open for lyrics.",
+      "If character is on the right, leave left side open for lyrics.",
+      "For centered portraits, keep lower third open for lyrics.",
+      "Avoid placing important face details in the lower third."
+    ],
+    "minimum_scene_count_target": 100,
+    "starter_scene_count": 20,
+    "scene_categories": [
+      "hero portrait",
+      "ranch landscape",
+      "political power",
+      "family tension",
+      "criminal mythology",
+      "aftermath scene",
+      "song thumbnail",
+      "lyric background"
+    ]
+  },
+  "image_prompt_template": {
+    "base_prompt": "Cinematic dark western portrait of Luke Bently, an elderly ranch patriarch and mafia-don cowboy, weathered face, stern eyes, black cowboy hat, heavy ranch coat, powerful presence, set on a massive cattle ranch under a stormy dusk sky, southern gothic atmosphere, dusty Americana, realistic cinematic lighting, serious tone, high detail, no text, no logo.",
+    "negative_prompt": "cartoon, comedy, sci-fi armor, futuristic city, bright pop colors, parody, smiling, clean fashion model, young man, neon cyberpunk, text, watermark, logo, distorted hands, extra fingers",
+    "style_keywords": [
+      "cinematic western",
+      "southern gothic",
+      "ranch noir",
+      "stormy dusk",
+      "weathered realism",
+      "high-detail character portrait"
+    ]
+  },
+  "song_prompt_template": {
+    "genre_prompt": "Dark outlaw country ballad with southern gothic atmosphere, deep gravelly male vocal, acoustic guitar, low electric guitar, pedal steel, dark fiddle, heavy sparse drums, cinematic tension, tragic ranch-noir storytelling. The song should feel like the fall of a powerful ranch patriarch and the haunted empire he built.",
+    "lyric_prompt": "Write a dark outlaw-country song from or about Luke Bently, a ruthless ranch patriarch who built an empire on land, loyalty, family control, and buried secrets. Use imagery of dust, blood, fences, brands, rivers, courtrooms, cattle, old trucks, and ghosts along the property line. The lyrics should be tragic, cinematic, and morally heavy, not cartoonishly violent.",
+    "song_structure": [
+      "Verse 1",
+      "Pre-Chorus",
+      "Chorus",
+      "Verse 2",
+      "Bridge",
+      "Final Chorus",
+      "Outro"
+    ],
+    "title_ideas": [
+      "The Train Station",
+      "Branded for Life",
+      "Blood in the Dust",
+      "The Law Wears My Name",
+      "Every Fence Line Has a Ghost",
+      "Kingdom Made of Cattle Bones",
+      "No One Leaves the Ranch Clean"
+    ]
+  },
+  "video_template": {
+    "visual_mood": "dark ranch noir with cinematic western atmosphere",
+    "effects": [
+      "slow zoom",
+      "film grain",
+      "dust particles",
+      "dark vignette",
+      "subtle red-brown glow during chorus",
+      "low audio-reactive waveform",
+      "slight camera shake on heavy drum hits"
+    ],
+    "lyrics_style": {
+      "font_style": "bold western serif or condensed cinematic serif",
+      "placement": "lower third or opposite side of character",
+      "color": "warm off-white",
+      "outline": "dark brown or black",
+      "shadow": "subtle"
+    }
+  },
+  "content_safety_and_originality_notes": [
+    "Keep the character original and avoid directly naming or copying existing TV characters, places, ranch names, or exact protected story elements.",
+    "Use the provided ideas as inspiration for a new fictional ranch-crime patriarch.",
+    "Avoid presenting violence as instructional. Keep violent material symbolic, narrative, and consequence-focused.",
+    "Avoid real-world political endorsements or imitation of real public figures."
+  ],
+  "file_naming": {
+    "character_json": "char_001_luke_bently.json",
+    "reference_image_pattern": "luke_bently_reference_{index:03d}.png",
+    "scene_image_pattern": "luke_bently_{setting_slug}_{composition}_{index:03d}.png",
+    "song_spec_pattern": "luke_bently_song_spec_{title_slug}.json",
+    "final_video_pattern": "luke_bently_{song_title_slug}_final.mp4"
+  }
+}

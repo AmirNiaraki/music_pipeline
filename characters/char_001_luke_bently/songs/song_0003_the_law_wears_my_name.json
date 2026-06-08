@@ -1,0 +1,44 @@
+{
+  "song_id": "char_001_luke_bently_song_0003",
+  "character_name": "Luke Bently",
+  "title": "The Law Wears My Name",
+  "source_description_prompt": "Write a cinematic outlaw-country song about Luke turning law and politics into weapons for the ranch. Set it between courtrooms, governor mansions, cattle fences, and stormy roads. The chorus should sound like an empire justifying itself while already falling apart.",
+  "style_prompt": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals. Song-specific direction: Write a cinematic outlaw-country song about Luke turning law and politics into weapons for the ranch. Set it between courtrooms, governor mansions, cattle fences, and stormy roads. The chorus should sound like an empire justifying itself while already falling apart. Keep the voice consistent with Luke Bently.",
+  "lyrics": "[Verse 1]\nThere are boots in the marble, dust on the floor\nA cattleman's shadow at the courthouse door\nPaper and pistol both sleep in the drawer\nOne signs the order, one settles the score\n\n[Pre-Chorus]\nThey built new roads toward my father's graves\nDrew straight lines through land we saved\nSo I put on a suit and I sharpened the frame\nIf the law is a weapon, let it wear my name\n\n[Chorus]\nThe law wears my name, the storm wears my brand\nEvery blacktop mile still answers to this land\nYou call it a kingdom, I call it the same\nBloodline and border, the law wears my name\n\n[Verse 2]\nGovernor's mansion with the curtains drawn\nPhones ringing blue till the break of dawn\nOutside the fences the vultures wait\nInside the family learns duty from hate\n\n[Bridge]\nBut empires lean when the rafters rot\nChildren remember what fathers forgot\nA throne made of cattle bones cannot stand\nWhen the ghosts start voting against the land\n\n[Final Chorus]\nThe law wore my name, the storm wore my brand\nEvery blacktop mile once answered to this land\nYou called it a kingdom, I called it flame\nNow the house is dark and the law wears my name\n\n[Outro]\nInk dries black, blood dries brown\nBoth look the same when the sun goes down.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nThere are boots in the marble, dust on the floor\nA cattleman's shadow at the courthouse door\nPaper and pistol both sleep in the drawer\nOne signs the order, one settles the score\n\n[Pre-Chorus]\nThey built new roads toward my father's graves\nDrew straight lines through land we saved\nSo I put on a suit and I sharpened the frame\nIf the law is a weapon, let it wear my name\n\n[Chorus]\nThe law wears my name, the storm wears my brand\nEvery blacktop mile still answers to this land\nYou call it a kingdom, I call it the same\nBloodline and border, the law wears my name\n\n[Verse 2]\nGovernor's mansion with the curtains drawn\nPhones ringing blue till the break of dawn\nOutside the fences the vultures wait\nInside the family learns duty from hate\n\n[Bridge]\nBut empires lean when the rafters rot\nChildren remember what fathers forgot\nA throne made of cattle bones cannot stand\nWhen the ghosts start voting against the land\n\n[Final Chorus]\nThe law wore my name, the storm wore my brand\nEvery blacktop mile once answered to this land\nYou called it a kingdom, I called it flame\nNow the house is dark and the law wears my name\n\n[Outro]\nInk dries black, blood dries brown\nBoth look the same when the sun goes down.",
+      "prompt": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals. Song-specific direction: Write a cinematic outlaw-country song about Luke turning law and politics into weapons for the ranch. Set it between courtrooms, governor mansions, cattle fences, and stormy roads. The chorus should sound like an empire justifying itself while already falling apart. Keep the voice consistent with Luke Bently.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_001_luke_bently/songs/song_0003_the_law_wears_my_name.json",
+    "lyrics_txt": "characters/char_001_luke_bently/songs/song_0003_the_law_wears_my_name_lyrics.txt",
+    "candidates_dir": "characters/char_001_luke_bently/songs/song_0003_the_law_wears_my_name_candidates/",
+    "accepted_audio": "characters/char_001_luke_bently/songs/song_0003_the_law_wears_my_name_accepted.mp3",
+    "final_video": "characters/char_001_luke_bently/songs/song_0003_the_law_wears_my_name_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ],
+  "score": 7,
+  "scene_prompt": "Stone courthouse steps at dusk, massive storm clouds rolling in from the west. An old black pickup parked on the street below. Cattle fencing visible at the edge of the small southwestern town. No people visible. Dramatic wide shot, warm-to-dark sky gradient, cinematic 16:9."
+}

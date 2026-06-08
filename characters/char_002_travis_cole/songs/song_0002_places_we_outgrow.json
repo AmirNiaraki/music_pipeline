@@ -1,0 +1,42 @@
+{
+  "song_id": "char_002_travis_cole_song_0002",
+  "character_name": "Travis Cole",
+  "title": "Places We Outgrow",
+  "source_description_prompt": "Write a reflective Americana song about returning near a hometown but not quite entering it. Use closed diners, screen doors, old trucks, church bells, barns, and the ache of realizing you can love a place and still not belong there anymore.",
+  "style_prompt": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger. Song-specific direction: Write a reflective Americana song about returning near a hometown but not quite entering it. Use closed diners, screen doors, old trucks, church bells, barns, and the ache of realizing you can love a place and still not belong there anymore. Keep the voice consistent with Travis Cole.",
+  "lyrics": "[Verse 1]\nI parked outside the county line\nCould see the steeple through the trees\nThe diner sign was missing glass\nThe old flag snapped in a tired breeze\n\n[Pre-Chorus]\nI almost drove past Miller's barn\nAlmost turned toward Maple Street\nBut memory is a loaded porch\nAnd I was scared of who I'd meet\n\n[Chorus]\nThere are places we outgrow\nThat never quite let go\nScreen doors, church bells, trucks that rust in rows\nYou can love a road so deep\nStill not be the one it keeps\nSome homes become the ache you know\nThere are places we outgrow\n\n[Verse 2]\nMy father's truck was not out front\nThe walnut tree was split by age\nA boy on a bike cut through the yard\nLike I was looking at another page\n\n[Pre-Chorus]\nI didn't knock, I didn't wave\nI let the gravel hold my name\nThe town stayed kind by staying still\nAnd I stayed kind by doing the same\n\n[Chorus]\nThere are places we outgrow\nThat never quite let go\nScreen doors, church bells, trucks that rust in rows\nYou can love a road so deep\nStill not be the one it keeps\nSome homes become the ache you know\nThere are places we outgrow\n\n[Bridge]\nThe past ain't dead, it just learns to stand\nAt the edge of town with open hands\n\n[Final Chorus]\nThere are places we outgrow\nThat never quite let go\nI whispered thanks where the soybeans grow\nYou can leave and still belong\nTo the first verse of an old song\nEven when the last line tells you no\nThere are places we outgrow\n\n[Outro]\nI turned around before the light\nAnd loved it better from outside.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nI parked outside the county line\nCould see the steeple through the trees\nThe diner sign was missing glass\nThe old flag snapped in a tired breeze\n\n[Pre-Chorus]\nI almost drove past Miller's barn\nAlmost turned toward Maple Street\nBut memory is a loaded porch\nAnd I was scared of who I'd meet\n\n[Chorus]\nThere are places we outgrow\nThat never quite let go\nScreen doors, church bells, trucks that rust in rows\nYou can love a road so deep\nStill not be the one it keeps\nSome homes become the ache you know\nThere are places we outgrow\n\n[Verse 2]\nMy father's truck was not out front\nThe walnut tree was split by age\nA boy on a bike cut through the yard\nLike I was looking at another page\n\n[Pre-Chorus]\nI didn't knock, I didn't wave\nI let the gravel hold my name\nThe town stayed kind by staying still\nAnd I stayed kind by doing the same\n\n[Chorus]\nThere are places we outgrow\nThat never quite let go\nScreen doors, church bells, trucks that rust in rows\nYou can love a road so deep\nStill not be the one it keeps\nSome homes become the ache you know\nThere are places we outgrow\n\n[Bridge]\nThe past ain't dead, it just learns to stand\nAt the edge of town with open hands\n\n[Final Chorus]\nThere are places we outgrow\nThat never quite let go\nI whispered thanks where the soybeans grow\nYou can leave and still belong\nTo the first verse of an old song\nEven when the last line tells you no\nThere are places we outgrow\n\n[Outro]\nI turned around before the light\nAnd loved it better from outside.",
+      "prompt": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger. Song-specific direction: Write a reflective Americana song about returning near a hometown but not quite entering it. Use closed diners, screen doors, old trucks, church bells, barns, and the ache of realizing you can love a place and still not belong there anymore. Keep the voice consistent with Travis Cole.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_002_travis_cole/songs/song_0002_places_we_outgrow.json",
+    "lyrics_txt": "characters/char_002_travis_cole/songs/song_0002_places_we_outgrow_lyrics.txt",
+    "candidates_dir": "characters/char_002_travis_cole/songs/song_0002_places_we_outgrow_candidates/",
+    "accepted_audio": "characters/char_002_travis_cole/songs/song_0002_places_we_outgrow_accepted.mp3",
+    "final_video": "characters/char_002_travis_cole/songs/song_0002_places_we_outgrow_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ]
+}

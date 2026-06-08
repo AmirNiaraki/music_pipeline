@@ -1,0 +1,20 @@
+{
+  "song_id": "char_XXX_name_song_0001",
+  "character_name": "Character Name",
+  "title": "Song Title",
+  "source_description_prompt": "Paste the description_prompt from character.json here exactly.",
+  "style_prompt": "Paste character style.description here, then append any song-specific production notes after a period. Example: '…avoid youthful clean vocals. This song should open with unaccompanied voice for the first verse before the band enters.'",
+  "lyrics": "[Verse 1]\nFirst line of verse\nSecond line\nThird line\nFourth line\n\n[Pre-Chorus]\nShort connecting line\nSecond line\n\n[Chorus]\nHook line one\nHook line two\nHook line three\nHook line four\n\n[Verse 2]\nDifferent words, same slot as Verse 1\nSecond line\nThird line\nFourth line\n\n[Pre-Chorus]\nSame or varied pre-chorus\nSecond line\n\n[Chorus]\nHook line one\nHook line two\nHook line three\nHook line four\n\n[Bridge]\nContrasting section — different feel\nBuilds tension before final chorus\nCan be 4–8 lines\n\n[Final Chorus]\nSame as chorus (or slightly opened up)\nHook line two\nHook line three\nHook line four\n\n[Outro]\nOne or two closing lines\nLet them land",
+  "mureka": {
+    "vocal_id": null,
+    "payload_template": {
+      "lyrics": "SAME AS lyrics FIELD ABOVE — copy here",
+      "prompt": "SAME AS style_prompt FIELD ABOVE — copy here",
+      "vocal_id": "<set_character_vocal_id_here>"
+    }
+  },
+  "paths": {
+    "accepted_audio": "characters/char_XXX_name/songs/song_0001_song_title_accepted.mp3",
+    "final_video":    "characters/char_XXX_name/songs/song_0001_song_title_final.mp4"
+  }
+}

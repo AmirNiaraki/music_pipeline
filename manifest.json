@@ -1,0 +1,149 @@
+{
+  "schema_version": "pipeline_minimal_v1",
+  "characters": [
+    {
+      "character_id": "char_001_luke_bently",
+      "name": "Luke Bently",
+      "character_file": "characters/char_001_luke_bently/character.json",
+      "songs": [
+        {
+          "title": "The Train Station",
+          "file": "characters/char_001_luke_bently/songs/song_0001_the_train_station.json"
+        },
+        {
+          "title": "Branded for Life",
+          "file": "characters/char_001_luke_bently/songs/song_0002_branded_for_life.json"
+        },
+        {
+          "title": "The Law Wears My Name",
+          "file": "characters/char_001_luke_bently/songs/song_0003_the_law_wears_my_name.json"
+        },
+        {
+          "title": "Every Fence Line Has a Ghost",
+          "file": "characters/char_001_luke_bently/songs/song_0004_every_fence_line_has_a_ghost.json"
+        },
+        {
+          "title": "No One Leaves the Ranch Clean",
+          "file": "characters/char_001_luke_bently/songs/song_0005_no_one_leaves_the_ranch_clean.json"
+        },
+        {
+          "title": "Kingdom Made of Cattle Bones",
+          "file": "characters/char_001_luke_bently/songs/song_0006_kingdom_made_of_cattle_bones.json"
+        },
+        {
+          "title": "The Governor's Hands",
+          "file": "characters/char_001_luke_bently/songs/song_0007_the_governor_s_hands.json"
+        },
+        {
+          "title": "Bloodline",
+          "file": "characters/char_001_luke_bently/songs/song_0008_bloodline.json"
+        },
+        {
+          "title": "The River Job",
+          "file": "characters/char_001_luke_bently/songs/song_0009_the_river_job.json"
+        },
+        {
+          "title": "Sixty Miles of Fence",
+          "file": "characters/char_001_luke_bently/songs/song_0010_sixty_miles_of_fence.json"
+        },
+        {
+          "title": "Before the Senate Came",
+          "file": "characters/char_001_luke_bently/songs/song_0011_before_the_senate_came.json"
+        },
+        {
+          "title": "What the Brand Costs",
+          "file": "characters/char_001_luke_bently/songs/song_0012_what_the_brand_costs.json"
+        },
+        {
+          "title": "Patron Saint of Cattle and Crime",
+          "file": "characters/char_001_luke_bently/songs/song_0013_patron_saint_of_cattle_and_crime.json"
+        },
+        {
+          "title": "The Last Road Home",
+          "file": "characters/char_001_luke_bently/songs/song_0014_the_last_road_home.json"
+        },
+        {
+          "title": "Courthouse Crown",
+          "file": "characters/char_001_luke_bently/songs/song_0015_courthouse_crown.json"
+        }
+      ]
+    },
+    {
+      "character_id": "char_002_travis_cole",
+      "name": "Travis Cole",
+      "character_file": "characters/char_002_travis_cole/character.json",
+      "songs": [
+        {
+          "title": "Where the Radio Fades",
+          "file": "characters/char_002_travis_cole/songs/song_0001_where_the_radio_fades.json"
+        },
+        {
+          "title": "Places We Outgrow",
+          "file": "characters/char_002_travis_cole/songs/song_0002_places_we_outgrow.json"
+        },
+        {
+          "title": "The Last Galactic Cowboy",
+          "file": "characters/char_002_travis_cole/songs/song_0003_the_last_galactic_cowboy.json"
+        },
+        {
+          "title": "The Long Way Back",
+          "file": "characters/char_002_travis_cole/songs/song_0004_the_long_way_back.json"
+        },
+        {
+          "title": "Old County Map",
+          "file": "characters/char_002_travis_cole/songs/song_0005_old_county_map.json"
+        }
+      ]
+    },
+    {
+      "character_id": "char_003_mae_calloway",
+      "name": "Mae Calloway",
+      "character_file": "characters/char_003_mae_calloway/character.json",
+      "songs": [
+        {
+          "title": "What the Mountain Keeps",
+          "file": "characters/char_003_mae_calloway/songs/song_0001_what_the_mountain_keeps.json"
+        },
+        {
+          "title": "Eli\u2019s Fiddle",
+          "file": "characters/char_003_mae_calloway/songs/song_0002_elis_fiddle.json"
+        },
+        {
+          "title": "The Hollow Went Quiet",
+          "file": "characters/char_003_mae_calloway/songs/song_0003_the_hollow_went_quiet.json"
+        },
+        {
+          "title": "November Garden",
+          "file": "characters/char_003_mae_calloway/songs/song_0004_november_garden.json"
+        },
+        {
+          "title": "The Preacher Left in January",
+          "file": "characters/char_003_mae_calloway/songs/song_0005_the_preacher_left_in_january.json"
+        }
+      ]
+    },
+    {
+      "character_id": "char_004_rose_harlow",
+      "name": "Rose Harlow",
+      "character_file": "characters/char_004_rose_harlow/character.json",
+      "songs": [
+        {
+          "title": "Whiskey and Ashes",
+          "file": "characters/char_004_rose_harlow/songs/song_0001_whiskey_and_ashes.json"
+        },
+        {
+          "title": "Loaded and Waiting",
+          "file": "characters/char_004_rose_harlow/songs/song_0002_loaded_and_waiting.json"
+        },
+        {
+          "title": "Letters in the Wind",
+          "file": "characters/char_004_rose_harlow/songs/song_0003_letters_in_the_wind.json"
+        },
+        {
+          "title": "I Don't Give a Fuck",
+          "file": "characters/char_004_rose_harlow/songs/song_0004_i_don_t_give_a_fuck.json"
+        }
+      ]
+    }
+  ]
+}

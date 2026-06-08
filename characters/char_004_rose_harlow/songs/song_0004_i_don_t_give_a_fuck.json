@@ -1,0 +1,20 @@
+{
+  "song_id": "char_004_rose_harlow_song_0004",
+  "character_name": "Rose Harlow",
+  "title": "I Don't Give a Fuck",
+  "source_description_prompt": "Female vocal. Cinematic dark country, modern heavy beats, dark trap rap, southern gothic, fast rhythmic vocal delivery, raspy and bold, heavy bassline, swampy guitar licks, defiant, no apologies, stadium-ready mix",
+  "style_prompt": "Female vocal. Cinematic dark country, modern heavy beats, dark trap rap, southern gothic, fast rhythmic vocal delivery, raspy and bold, heavy bassline, swampy guitar licks, defiant, no apologies, stadium-ready mix",
+  "lyrics": "[Verse 1]  \nCaught in a patch of mesquite, draggin' my boots through dust,  \nMoonlight whispers secrets that only the night can trust,  \nWhiskey neat in my hand, revolver stashed in my bag,  \nNo one's gonna cross me tonight with a heart full of red flag.  \n\n[Pre-Chorus]  \nFifteen years of ghosts follow every step I take,  \nBut under these neon lights, there's no past I can't shake.  \n\n[Chorus]  \nI don't give a fuck if the world’s about to end,  \nI've danced with danger, called the outlaw a friend,  \nIn this honky-tonk haven, I’m the queen of lost and found,  \nI don't give a fuck, let the whole damn place burn down.  \n\n[Verse 2]  \nLetters unsent, lover’s lies tangled in the smoke,  \nHearts beat like drums, promises are fragile as hope,  \nDesire's a loaded gun, cocked and ready to fire,  \nIn this crooked world, truth’s just another liar.  \n\n[Pre-Chorus]  \nFifteen years of dreams buried deep in the sand,  \nTonight they rise with the dust, by my own command.  \n\n[Chorus]  \nI don't give a fuck if the world’s about to end,  \nI've danced with danger, called the outlaw a friend,  \nIn this honky-tonk haven, I’m the queen of lost and found,  \nI don't give a fuck, let the whole damn place burn down.",
+  "mureka": {
+    "vocal_id": null,
+    "payload_template": {
+      "lyrics": "[Verse 1]  \nCaught in a patch of mesquite, draggin' my boots through dust,  \nMoonlight whispers secrets that only the night can trust,  \nWhiskey neat in my hand, revolver stashed in my bag,  \nNo one's gonna cross me tonight with a heart full of red flag.  \n\n[Pre-Chorus]  \nFifteen years of ghosts follow every step I take,  \nBut under these neon lights, there's no past I can't shake.  \n\n[Chorus]  \nI don't give a fuck if the world’s about to end,  \nI've danced with danger, called the outlaw a friend,  \nIn this honky-tonk haven, I’m the queen of lost and found,  \nI don't give a fuck, let the whole damn place burn down.  \n\n[Verse 2]  \nLetters unsent, lover’s lies tangled in the smoke,  \nHearts beat like drums, promises are fragile as hope,  \nDesire's a loaded gun, cocked and ready to fire,  \nIn this crooked world, truth’s just another liar.  \n\n[Pre-Chorus]  \nFifteen years of dreams buried deep in the sand,  \nTonight they rise with the dust, by my own command.  \n\n[Chorus]  \nI don't give a fuck if the world’s about to end,  \nI've danced with danger, called the outlaw a friend,  \nIn this honky-tonk haven, I’m the queen of lost and found,  \nI don't give a fuck, let the whole damn place burn down.",
+      "prompt": "Female vocal. Cinematic dark country, modern heavy beats, dark trap rap, southern gothic, fast rhythmic vocal delivery, raspy and bold, heavy bassline, swampy guitar licks, defiant, no apologies, stadium-ready mix",
+      "vocal_id": null
+    }
+  },
+  "paths": {
+    "accepted_audio": "characters/char_004_rose_harlow/songs/song_0004_i_don_t_give_a_fuck_accepted.mp3",
+    "final_video": "characters/char_004_rose_harlow/songs/song_0004_i_don_t_give_a_fuck_final.mp4"
+  }
+}

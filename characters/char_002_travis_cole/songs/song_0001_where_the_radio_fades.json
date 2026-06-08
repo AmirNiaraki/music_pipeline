@@ -1,0 +1,42 @@
+{
+  "song_id": "char_002_travis_cole_song_0001",
+  "character_name": "Travis Cole",
+  "title": "Where the Radio Fades",
+  "source_description_prompt": "Write a heartland country song from Travis Cole’s perspective during a late-night drive. Ground the emotion in dashboard lights, static radio, county roads, cornfields, and the moment when the signal fades but the memory gets clearer.",
+  "style_prompt": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger. Song-specific direction: Write a heartland country song from Travis Cole’s perspective during a late-night drive. Ground the emotion in dashboard lights, static radio, county roads, cornfields, and the moment when the signal fades but the memory gets clearer. Keep the voice consistent with Travis Cole.",
+  "lyrics": "[Verse 1]\nDashboard lights make a chapel of the cab\nCounty road rolling like a long old hymn\nCornfields lean where the headlights pass\nAnd the night lets the old days in\n\n[Pre-Chorus]\nStatic climbs through a song I knew\nFrom a summer I swore would stay\nThe farther I get from the water tower\nThe clearer I hear her say\n\n[Chorus]\nThat's where the radio fades\nThat's where the memory stays\nSomewhere past the last porch light\nAnd the first sign out of town\nI lose the station in the dark\nBut I still know every part\nOf a voice I never turned around\nWhere the radio fades\n\n[Verse 2]\nThere was a diner with a red Coke sign\nNow it's plywood, weeds, and rain\nI can still smell coffee through a window crack\nStill see my father in the lane\n\n[Pre-Chorus]\nI don't call it regret anymore\nJust a road that learned my name\nEvery mile is a small-town ghost\nRiding in the passing lane\n\n[Chorus]\nThat's where the radio fades\nThat's where the memory stays\nSomewhere past the last porch light\nAnd the first sign out of town\nI lose the station in the dark\nBut I still know every part\nOf a voice I never turned around\nWhere the radio fades\n\n[Bridge]\nI keep both hands on the wheel\nLike a man who knows what's real\nBut the rearview glows the color of July\n\n[Final Chorus]\nThat's where the radio fades\nThat's where the memory stays\nThe signal dies, the truth comes through\nSoft as a screen door sound\nI lose the station in the dark\nBut I still know every part\nOf the life I laid back down\nWhere the radio fades\n\n[Outro]\nOne more mile, one more song\nAlmost home, already gone.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nDashboard lights make a chapel of the cab\nCounty road rolling like a long old hymn\nCornfields lean where the headlights pass\nAnd the night lets the old days in\n\n[Pre-Chorus]\nStatic climbs through a song I knew\nFrom a summer I swore would stay\nThe farther I get from the water tower\nThe clearer I hear her say\n\n[Chorus]\nThat's where the radio fades\nThat's where the memory stays\nSomewhere past the last porch light\nAnd the first sign out of town\nI lose the station in the dark\nBut I still know every part\nOf a voice I never turned around\nWhere the radio fades\n\n[Verse 2]\nThere was a diner with a red Coke sign\nNow it's plywood, weeds, and rain\nI can still smell coffee through a window crack\nStill see my father in the lane\n\n[Pre-Chorus]\nI don't call it regret anymore\nJust a road that learned my name\nEvery mile is a small-town ghost\nRiding in the passing lane\n\n[Chorus]\nThat's where the radio fades\nThat's where the memory stays\nSomewhere past the last porch light\nAnd the first sign out of town\nI lose the station in the dark\nBut I still know every part\nOf a voice I never turned around\nWhere the radio fades\n\n[Bridge]\nI keep both hands on the wheel\nLike a man who knows what's real\nBut the rearview glows the color of July\n\n[Final Chorus]\nThat's where the radio fades\nThat's where the memory stays\nThe signal dies, the truth comes through\nSoft as a screen door sound\nI lose the station in the dark\nBut I still know every part\nOf the life I laid back down\nWhere the radio fades\n\n[Outro]\nOne more mile, one more song\nAlmost home, already gone.",
+      "prompt": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger. Song-specific direction: Write a heartland country song from Travis Cole’s perspective during a late-night drive. Ground the emotion in dashboard lights, static radio, county roads, cornfields, and the moment when the signal fades but the memory gets clearer. Keep the voice consistent with Travis Cole.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_002_travis_cole/songs/song_0001_where_the_radio_fades.json",
+    "lyrics_txt": "characters/char_002_travis_cole/songs/song_0001_where_the_radio_fades_lyrics.txt",
+    "candidates_dir": "characters/char_002_travis_cole/songs/song_0001_where_the_radio_fades_candidates/",
+    "accepted_audio": "characters/char_002_travis_cole/songs/song_0001_where_the_radio_fades_accepted.mp3",
+    "final_video": "characters/char_002_travis_cole/songs/song_0001_where_the_radio_fades_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ]
+}

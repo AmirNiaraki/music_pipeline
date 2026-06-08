@@ -1,0 +1,42 @@
+{
+  "song_id": "char_002_travis_cole_song_0003",
+  "character_name": "Travis Cole",
+  "title": "The Last Galactic Cowboy",
+  "source_description_prompt": "Write a warm, melancholy country ballad explaining the title as a human metaphor, not science fiction. The distance is between a farmhouse porch and a lifetime of highways. Use sunset, rearview glow, old songs, dust, and one quiet final line that lands softly.",
+  "style_prompt": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger. Song-specific direction: Write a warm, melancholy country ballad explaining the title as a human metaphor, not science fiction. The distance is between a farmhouse porch and a lifetime of highways. Use sunset, rearview glow, old songs, dust, and one quiet final line that lands softly. Keep the voice consistent with Travis Cole.",
+  "lyrics": "[Verse 1]\nI never rode a rocket, never touched the moon\nJust chased a westbound sunset out of my old room\nA farmhouse porch got smaller in the glass\nAnd I mistook the highway for a way to outrun the past\n\n[Pre-Chorus]\nBut distance has a funny way\nOf turning dirt roads into stars\nEvery town I couldn't stay\nLeft its dust across my heart\n\n[Chorus]\nI'm the last galactic cowboy\nRiding where the old songs go\nFrom a screen door in the evening\nTo a thousand miles of radio\nNot lost among the planets\nJust far from who I was\nThe last galactic cowboy\nMade of memory and dust\n\n[Verse 2]\nI played bars in Amarillo, county fairs in Tennessee\nSang for strangers who looked homesick just like me\nEvery neon motel window, every coffee after two\nHeld a little Iowa sky I never meant to lose\n\n[Pre-Chorus]\nThe rearview glow is amber\nThe front glass turns to black\nYou can spend a lifetime leaving\nAnd still keep looking back\n\n[Chorus]\nI'm the last galactic cowboy\nRiding where the old songs go\nFrom a screen door in the evening\nTo a thousand miles of radio\nNot lost among the planets\nJust far from who I was\nThe last galactic cowboy\nMade of memory and dust\n\n[Bridge]\nMaybe every road is orbit\nRound a porch light we can't see\nMaybe home is just the gravity\nThat won't set a drifter free\n\n[Final Chorus]\nI'm the last galactic cowboy\nRiding where the old songs go\nFrom a screen door in the evening\nTo a quiet fading glow\nNot lost among the planets\nJust learning what it does\nTo carry your beginning\nLike a saddle full of dust\n\n[Outro]\nI never left the porch as far as I thought I did.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nI never rode a rocket, never touched the moon\nJust chased a westbound sunset out of my old room\nA farmhouse porch got smaller in the glass\nAnd I mistook the highway for a way to outrun the past\n\n[Pre-Chorus]\nBut distance has a funny way\nOf turning dirt roads into stars\nEvery town I couldn't stay\nLeft its dust across my heart\n\n[Chorus]\nI'm the last galactic cowboy\nRiding where the old songs go\nFrom a screen door in the evening\nTo a thousand miles of radio\nNot lost among the planets\nJust far from who I was\nThe last galactic cowboy\nMade of memory and dust\n\n[Verse 2]\nI played bars in Amarillo, county fairs in Tennessee\nSang for strangers who looked homesick just like me\nEvery neon motel window, every coffee after two\nHeld a little Iowa sky I never meant to lose\n\n[Pre-Chorus]\nThe rearview glow is amber\nThe front glass turns to black\nYou can spend a lifetime leaving\nAnd still keep looking back\n\n[Chorus]\nI'm the last galactic cowboy\nRiding where the old songs go\nFrom a screen door in the evening\nTo a thousand miles of radio\nNot lost among the planets\nJust far from who I was\nThe last galactic cowboy\nMade of memory and dust\n\n[Bridge]\nMaybe every road is orbit\nRound a porch light we can't see\nMaybe home is just the gravity\nThat won't set a drifter free\n\n[Final Chorus]\nI'm the last galactic cowboy\nRiding where the old songs go\nFrom a screen door in the evening\nTo a quiet fading glow\nNot lost among the planets\nJust learning what it does\nTo carry your beginning\nLike a saddle full of dust\n\n[Outro]\nI never left the porch as far as I thought I did.",
+      "prompt": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger. Song-specific direction: Write a warm, melancholy country ballad explaining the title as a human metaphor, not science fiction. The distance is between a farmhouse porch and a lifetime of highways. Use sunset, rearview glow, old songs, dust, and one quiet final line that lands softly. Keep the voice consistent with Travis Cole.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_002_travis_cole/songs/song_0003_the_last_galactic_cowboy.json",
+    "lyrics_txt": "characters/char_002_travis_cole/songs/song_0003_the_last_galactic_cowboy_lyrics.txt",
+    "candidates_dir": "characters/char_002_travis_cole/songs/song_0003_the_last_galactic_cowboy_candidates/",
+    "accepted_audio": "characters/char_002_travis_cole/songs/song_0003_the_last_galactic_cowboy_accepted.mp3",
+    "final_video": "characters/char_002_travis_cole/songs/song_0003_the_last_galactic_cowboy_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ]
+}

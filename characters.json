@@ -1,0 +1,67 @@
+{
+  "characters": [
+    {
+      "name": "Luke Bently",
+      "description": "A ruthless ranch patriarch with the soul of a mafia boss and the silhouette of a cowboy. He rules a vast cattle empire through land, loyalty, family control, political power, and buried secrets. His songs should feel like confessions from a dying western kingdom: violent in memory, tragic in consequence, and heavy with dust, blood, fences, brands, rivers, courtrooms, and ghosts along the property line.",
+      "style": {
+        "description": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals."
+      },
+      "songs": [
+        {
+          "title": "The Train Station",
+          "description_prompt": "Write a dark outlaw-country song about Luke Bently and the whispered place beyond the border where the ranch sends its ghosts. Make it mythic and consequence-focused, not procedural. Use dust, cliffs, headlights, branded men, cattle bones, and the feeling that no one leaves the ranch clean."
+        },
+        {
+          "title": "Branded for Life",
+          "description_prompt": "Write a heavy southern gothic country-rock song about the ranch brand as a blood oath. The narrator can be a ranch hand who was saved by Luke but became owned by him. Use imagery of hot iron, bunkhouse shadows, leather gloves, loyalty, fear, and a debt that can never be paid."
+        },
+        {
+          "title": "The Law Wears My Name",
+          "description_prompt": "Write a cinematic outlaw-country song about Luke turning law and politics into weapons for the ranch. Set it between courtrooms, governor mansions, cattle fences, and stormy roads. The chorus should sound like an empire justifying itself while already falling apart."
+        }
+      ]
+    },
+    {
+      "name": "Travis Cole",
+      "description": "A weathered heartland drifter who left his small Midwest hometown young and spent the rest of his life measuring the distance between who he was and who he became. He is the Last Galactic Cowboy only metaphorically: the road, memory, old farms, dashboard lights, closed diners, and unreachable childhood skies are his cosmos.",
+      "style": {
+        "description": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger."
+      },
+      "songs": [
+        {
+          "title": "Where the Radio Fades",
+          "description_prompt": "Write a heartland country song from Travis Cole’s perspective during a late-night drive. Ground the emotion in dashboard lights, static radio, county roads, cornfields, and the moment when the signal fades but the memory gets clearer."
+        },
+        {
+          "title": "Places We Outgrow",
+          "description_prompt": "Write a reflective Americana song about returning near a hometown but not quite entering it. Use closed diners, screen doors, old trucks, church bells, barns, and the ache of realizing you can love a place and still not belong there anymore."
+        },
+        {
+          "title": "The Last Galactic Cowboy",
+          "description_prompt": "Write a warm, melancholy country ballad explaining the title as a human metaphor, not science fiction. The distance is between a farmhouse porch and a lifetime of highways. Use sunset, rearview glow, old songs, dust, and one quiet final line that lands softly."
+        }
+      ]
+    },
+    {
+      "name": "Mae Calloway",
+      "description": "An Appalachian widow and mountain singer who buried her husband, watched her hollow empty, and kept singing because song was the only thing left that told the truth. Her music is grief without self-pity: fierce, austere, specific, dignified, and rooted in the mine, the porch, the fiddle, the garden, the church pew, and the cold ground.",
+      "style": {
+        "description": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing."
+      },
+      "songs": [
+        {
+          "title": "What the Mountain Keeps",
+          "description_prompt": "Write a slow Appalachian gothic folk song from Mae Calloway’s perspective about the mountain remembering what people try to bury. Use the hill, hollow, mine shaft, cold ground, porch boards, and the sense that staying is its own form of testimony."
+        },
+        {
+          "title": "Eli’s Fiddle",
+          "description_prompt": "Write a sparse dark folk-country song about Mae’s late husband’s fiddle hanging on the wall after the mine took him. Keep the grief specific and physical: dust on strings, kitchen light, children sleeping, church silence, and music that no longer knows whose hands it belongs to."
+        },
+        {
+          "title": "The Hollow Went Quiet",
+          "description_prompt": "Write a slow mountain ballad about the day the mine stopped and the town began emptying. The chorus should not offer comfort. Use abandoned school windows, closed church doors, garden rows, winter trees, and Mae’s voice as the last sound that refuses to leave."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "song_id": "char_001_luke_bently_song_0002",
+  "character_name": "Luke Bently",
+  "title": "Branded for Life",
+  "source_description_prompt": "Write a heavy southern gothic country-rock song about the ranch brand as a blood oath. The narrator can be a ranch hand who was saved by Luke but became owned by him. Use imagery of hot iron, bunkhouse shadows, leather gloves, loyalty, fear, and a debt that can never be paid.",
+  "style_prompt": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals. Song-specific direction: Write a heavy southern gothic country-rock song about the ranch brand as a blood oath. The narrator can be a ranch hand who was saved by Luke but became owned by him. Use imagery of hot iron, bunkhouse shadows, leather gloves, loyalty, fear, and a debt that can never be paid. Keep the voice consistent with Luke Bently.",
+  "lyrics": "[Verse 1]\nI came to the bunkhouse with nowhere to run\nA bottle in my hand and a warrant in the sun\nLuke said, boy, I can make all that gone\nBut nothing rides free on this side of dawn\n\n[Pre-Chorus]\nHot iron hissed like the mouth of hell\nLeather glove tight and the room went still\nI thought I was saved when the smoke curled high\nDidn't know salvation had a price for life\n\n[Chorus]\nBranded for life, burned into the skin\nA second chance door that won't open again\nLoyalty sounds like a hymn till it bites\nI was given a name, then branded for life\n\n[Verse 2]\nWe fixed broken fences and buried broken truths\nKept our eyes down in our Sunday boots\nA debt to the ranch is a river too wide\nYou can cross it once, but you never change sides\n\n[Bridge]\nSome nights I dream that the mark comes clean\nCold water, white soap, nothing underneath\nBut morning shows what the mirror knows\nIron remembers what mercy owes\n\n[Final Chorus]\nBranded for life, burned into the skin\nA second chance door that won't open again\nLoyalty sounds like a hymn till it bites\nI was given a name, then branded for life\n\n[Outro]\nLuke called it family, I called it debt\nThe smoke is gone but I smell it yet.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nI came to the bunkhouse with nowhere to run\nA bottle in my hand and a warrant in the sun\nLuke said, boy, I can make all that gone\nBut nothing rides free on this side of dawn\n\n[Pre-Chorus]\nHot iron hissed like the mouth of hell\nLeather glove tight and the room went still\nI thought I was saved when the smoke curled high\nDidn't know salvation had a price for life\n\n[Chorus]\nBranded for life, burned into the skin\nA second chance door that won't open again\nLoyalty sounds like a hymn till it bites\nI was given a name, then branded for life\n\n[Verse 2]\nWe fixed broken fences and buried broken truths\nKept our eyes down in our Sunday boots\nA debt to the ranch is a river too wide\nYou can cross it once, but you never change sides\n\n[Bridge]\nSome nights I dream that the mark comes clean\nCold water, white soap, nothing underneath\nBut morning shows what the mirror knows\nIron remembers what mercy owes\n\n[Final Chorus]\nBranded for life, burned into the skin\nA second chance door that won't open again\nLoyalty sounds like a hymn till it bites\nI was given a name, then branded for life\n\n[Outro]\nLuke called it family, I called it debt\nThe smoke is gone but I smell it yet.",
+      "prompt": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals. Song-specific direction: Write a heavy southern gothic country-rock song about the ranch brand as a blood oath. The narrator can be a ranch hand who was saved by Luke but became owned by him. Use imagery of hot iron, bunkhouse shadows, leather gloves, loyalty, fear, and a debt that can never be paid. Keep the voice consistent with Luke Bently.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_001_luke_bently/songs/song_0002_branded_for_life.json",
+    "lyrics_txt": "characters/char_001_luke_bently/songs/song_0002_branded_for_life_lyrics.txt",
+    "candidates_dir": "characters/char_001_luke_bently/songs/song_0002_branded_for_life_candidates/",
+    "accepted_audio": "characters/char_001_luke_bently/songs/song_0002_branded_for_life_accepted.mp3",
+    "final_video": "characters/char_001_luke_bently/songs/song_0002_branded_for_life_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ],
+  "score": 7,
+  "scene_prompt": "Interior of a dark bunkhouse at night. A branding iron glowing red-orange leans against a stone fireplace, casting dramatic amber shadows across worn leather work gloves and coiled rope on a raw wooden floor. Dust motes in the firelight. No people visible. Cinematic 16:9, moody low-key lighting, southwestern gothic."
+}

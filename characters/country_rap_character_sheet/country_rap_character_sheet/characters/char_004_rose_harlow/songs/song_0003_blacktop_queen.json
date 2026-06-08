@@ -1,0 +1,42 @@
+{
+  "song_id": "song_0003_blacktop_queen",
+  "character_name": "Rose Harlow",
+  "title": "Blacktop Queen",
+  "description_prompt": "A southern hip-hop dark country track about Rose owning the highway at night, running from small-town limits, false friends, and old rules. The song should mix fast rhythmic vocal delivery with a powerful defiant chorus over 808s, trap hats, stomp percussion, and swamp guitar.",
+  "style_prompt": "Cinematic dark country trap, modern heavy beats, dark trap country, southern gothic, fast rhythmic vocal delivery, raspy bold female voice, heavy bassline, sharp trap hi-hats, swampy guitar licks, defiant no-apologies hook, stadium-ready mix.",
+  "lyrics": "[Verse 1]\nMidnight engine with the dash lights blue\nTwo-lane kingdom and a rearview truth\nSmall town tried to put a chain on me\nNow I got that blacktop under my feet\n\nI rap real fast when the fear comes near\nGot a hundred old ghosts in the atmosphere\nKick drum knocking like a debt unpaid\nI don't slow down for a shadow parade\n\n[Pre-Chorus]\nTell the county I ain't coming back\nUnless the whole sky burns over the track\n\n[Chorus]\nI'm the blacktop queen, I'm the night-road rider\n808 heart with a gasoline fire\nHands on the wheel and my voice turned mean\nAin't no crown like the blacktop queen\nI run from rules, not from pain\nLeave my name in the thunder and rain\nHeadlights cut where the past has been\nBlacktop queen coming through again\n\n[Verse 2]\nSharp hi-hats like sparks on wire\nSwamp guitar growling through a church-house choir\nThey said good girls stay, bad girls leave\nI said watch this dust, then remember me\n\nGot a pocket full of no, got a mouth full of truth\nGot a melody dark as a motel room\nIf the devil wants a ride, he can pay in cash\nI got miles to burn and a world to pass\n\n[Bridge]\nThe road don't ask me who I was\nIt just hums low through the midnight dust\n\n[Final Chorus]\nI'm the blacktop queen, I'm the night-road rider\n808 heart with a gasoline fire\nHands on the wheel and my voice turned mean\nAin't no crown like the blacktop queen\nI run from rules, not from pain\nLeave my name in the thunder and rain\nHeadlights cut where the past has been\nBlacktop queen coming through again\n\n[Outro]\nTell them I vanished, tell them I flew\nTell them the blacktop finally knew\n",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nMidnight engine with the dash lights blue\nTwo-lane kingdom and a rearview truth\nSmall town tried to put a chain on me\nNow I got that blacktop under my feet\n\nI rap real fast when the fear comes near\nGot a hundred old ghosts in the atmosphere\nKick drum knocking like a debt unpaid\nI don't slow down for a shadow parade\n\n[Pre-Chorus]\nTell the county I ain't coming back\nUnless the whole sky burns over the track\n\n[Chorus]\nI'm the blacktop queen, I'm the night-road rider\n808 heart with a gasoline fire\nHands on the wheel and my voice turned mean\nAin't no crown like the blacktop queen\nI run from rules, not from pain\nLeave my name in the thunder and rain\nHeadlights cut where the past has been\nBlacktop queen coming through again\n\n[Verse 2]\nSharp hi-hats like sparks on wire\nSwamp guitar growling through a church-house choir\nThey said good girls stay, bad girls leave\nI said watch this dust, then remember me\n\nGot a pocket full of no, got a mouth full of truth\nGot a melody dark as a motel room\nIf the devil wants a ride, he can pay in cash\nI got miles to burn and a world to pass\n\n[Bridge]\nThe road don't ask me who I was\nIt just hums low through the midnight dust\n\n[Final Chorus]\nI'm the blacktop queen, I'm the night-road rider\n808 heart with a gasoline fire\nHands on the wheel and my voice turned mean\nAin't no crown like the blacktop queen\nI run from rules, not from pain\nLeave my name in the thunder and rain\nHeadlights cut where the past has been\nBlacktop queen coming through again\n\n[Outro]\nTell them I vanished, tell them I flew\nTell them the blacktop finally knew\n",
+      "prompt": "Cinematic dark country trap, modern heavy beats, dark trap country, southern gothic, fast rhythmic vocal delivery, raspy bold female voice, heavy bassline, sharp trap hi-hats, swampy guitar licks, defiant no-apologies hook, stadium-ready mix.",
+      "vocal_id": "<set_rose_harlow_vocal_id_here>",
+      "reference_id": "<optional_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Create or select Rose Harlow's vocal_id from an original legally usable female country-rap vocal sample.",
+    "step_2": "Send this song JSON's lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate 4 candidates and save them in the candidates directory.",
+    "step_4": "Choose the take with the most consistent bold, raspy, fearless female voice.",
+    "step_5": "Save accepted audio and update accepted_audio path.",
+    "step_6": "Use the final lyrics and accepted audio to generate a lyric video."
+  },
+  "paths": {
+    "song_json": "characters/char_004_rose_harlow/songs/song_0003_blacktop_queen.json",
+    "candidates_dir": "characters/char_004_rose_harlow/songs/song_0003_blacktop_queen_candidates/",
+    "accepted_audio": "characters/char_004_rose_harlow/songs/song_0003_blacktop_queen_accepted.mp3",
+    "final_video": "characters/char_004_rose_harlow/songs/song_0003_blacktop_queen_final.mp4"
+  },
+  "qa_checklist": [
+    "Female vocal sounds bold, raspy, confident, and consistent with Rose Harlow.",
+    "Verses have rhythmic aggressive country-rap delivery.",
+    "Hook is gritty, melodic, memorable, and powerful.",
+    "Production includes 808 bass/trap percussion plus dark country guitars.",
+    "Mood stays rebellious, cinematic, and unapologetic.",
+    "Avoids pop sweetness, comedy-country, and clean Nashville gloss."
+  ]
+}

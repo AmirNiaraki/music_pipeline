@@ -1,0 +1,40 @@
+{
+  "name": "Travis Cole",
+  "description": "A weathered heartland drifter who left his small Midwest hometown young and spent the rest of his life measuring the distance between who he was and who he became. He is the Last Galactic Cowboy only metaphorically: the road, memory, old farms, dashboard lights, closed diners, and unreachable childhood skies are his cosmos.",
+  "style": {
+    "description": "Heartland country / Americana with warm acoustic production. Weathered mid-tenor male vocal, warm and slightly hoarse, conversational in verses and fuller in choruses without becoming dramatic. Slow to mid-tempo, around 72-92 BPM, unhurried with breathing room. Fingerpicked acoustic guitar, pedal steel, brush drums, upright bass, sparse piano, harmonica or light fiddle. Mood: nostalgic, melancholic, wistful, honest, quietly hopeful, lonesome. Avoid bro-country, stadium anthem production, hip-hop country fusion, sci-fi literalism, glossy pop polish, or bitter anger."
+  },
+  "songs": [
+    {
+      "title": "Where the Radio Fades",
+      "description_prompt": "Write a heartland country song from Travis Cole’s perspective during a late-night drive. Ground the emotion in dashboard lights, static radio, county roads, cornfields, and the moment when the signal fades but the memory gets clearer."
+    },
+    {
+      "title": "Places We Outgrow",
+      "description_prompt": "Write a reflective Americana song about returning near a hometown but not quite entering it. Use closed diners, screen doors, old trucks, church bells, barns, and the ache of realizing you can love a place and still not belong there anymore."
+    },
+    {
+      "title": "The Last Galactic Cowboy",
+      "description_prompt": "Write a warm, melancholy country ballad explaining the title as a human metaphor, not science fiction. The distance is between a farmhouse porch and a lifetime of highways. Use sunset, rearview glow, old songs, dust, and one quiet final line that lands softly."
+    },
+    {
+      "title": "The Long Way Back",
+      "description_prompt": "Write a heartland country song about Travis driving the back-road route home after hearing his father is declining. He takes the river road, the old Mill highway, the gravel stretch behind the Lutheran church — consciously choosing the slow route to delay arriving. The radio finds an old station briefly. He arrives after dark and sits in the driveway with the engine running before getting out."
+    },
+    {
+      "title": "Old County Map",
+      "description_prompt": "Write a quiet Americana song about a county map tacked above Travis's father's workbench — a pencil circle around the home place, roads to feed stores that are now wellness centers, gravel roads now paved. The map is more honest than the current landscape. End with the father leaving it to Travis when he sold the house. Travis keeps it in the truck."
+    },
+    {
+      "title": "What the Farmers Kept",
+      "description_prompt": "Write a sparse Americana song about what gets left behind when a family farm is sold — not the big things but the specific small ones: a calendar still open to the year the barn burned, a coffee can full of bent nails, a window that never closed right. Travis is walking through an empty farmhouse for the last time. The song should feel like inventory taken with grief."
+    },
+    {
+      "title": "Thirty Miles of Nothing",
+      "description_prompt": "Write a meditative heartland song about a stretch of highway Travis drives regularly — thirty miles between two towns with nothing in between except fields, a water tower, and a grain elevator that's been empty for years. Use the emptiness itself as the emotional subject. What does it mean to keep driving through a place that has already decided it's done?"
+    }
+  ],
+  "sonic_identity": {
+    "vocal_id": null
+  }
+}

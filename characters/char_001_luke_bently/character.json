@@ -1,0 +1,77 @@
+{
+  "name": "Luke Bently",
+  "description": "A ruthless ranch patriarch with the soul of a mafia boss and the silhouette of a cowboy. He rules a vast cattle empire through land, loyalty, family control, political power, and buried secrets. His songs should feel like confessions from a dying western kingdom: violent in memory, tragic in consequence, and heavy with dust, blood, fences, brands, rivers, courtrooms, and ghosts along the property line.",
+  "style": {
+    "description": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals."
+  },
+  "songs": [
+    {
+      "title": "The Train Station",
+      "description_prompt": "Write a dark outlaw-country song about Luke Bently and the whispered place beyond the border where the ranch sends its ghosts. Make it mythic and consequence-focused, not procedural. Use dust, cliffs, headlights, branded men, cattle bones, and the feeling that no one leaves the ranch clean."
+    },
+    {
+      "title": "Branded for Life",
+      "description_prompt": "Write a heavy southern gothic country-rock song about the ranch brand as a blood oath. The narrator can be a ranch hand who was saved by Luke but became owned by him. Use imagery of hot iron, bunkhouse shadows, leather gloves, loyalty, fear, and a debt that can never be paid."
+    },
+    {
+      "title": "The Law Wears My Name",
+      "description_prompt": "Write a cinematic outlaw-country song about Luke turning law and politics into weapons for the ranch. Set it between courtrooms, governor mansions, cattle fences, and stormy roads. The chorus should sound like an empire justifying itself while already falling apart."
+    },
+    {
+      "title": "Every Fence Line Has a Ghost",
+      "description_prompt": "Write a slow dark-country ballad from Luke's perspective about the ranch fences as markers of buried crimes. Use imagery of rusted wire, fence posts in frozen ground, property surveys that don't quite add up, and the sense that every boundary line holds the memory of something buried or broken."
+    },
+    {
+      "title": "No One Leaves the Ranch Clean",
+      "description_prompt": "Write a narrative outlaw-country song about a ranch hand named Billy who tries to leave and build a new life, only to find the ranch follows him. Luke appears as a voice and a presence. Use concrete details: Nevada, a wrist brand that gets hot at night, a new wife who doesn't ask questions, cattle sounds at 4am. The chorus is Luke's warning made permanent."
+    },
+    {
+      "title": "Kingdom Made of Cattle Bones",
+      "description_prompt": "Write a mythic, cinematic outlaw-country song about the Bently ranch as an empire built on exploitation — land, bodies, livestock, and political power all treated as the same resource. Luke is aging, aware the empire will outlast him but not protect him. Use the imagery of cattle bones, dried river beds, courthouse marble, and a throne that was never meant to last."
+    },
+    {
+      "title": "The Governor's Hands",
+      "description_prompt": "Write a dark character study about Luke in the governor's mansion — how the same hands that drove fence posts and authorized violence now sign legislation and shake hands at fundraisers. The song should feel like two identities occupying one body. Use contrasting images: branding iron and fountain pen, cattle brand and state seal, bunkhouse and marble floor."
+    },
+    {
+      "title": "Bloodline",
+      "description_prompt": "Dark outlaw country ballad, deep brooding male baritone, acoustic guitar fingerpicking, pedal steel, sparse kick drum, cinematic strings, 68 BPM, tragic paternal weight, a father who turned his children into weapons and calls it love, dynasty-collapse storytelling"
+    },
+    {
+      "title": "The River Job",
+      "description_prompt": "Heavy swamp country noir, gritty male baritone, overdriven electric guitar, slide guitar, thick bass, stomp drums, 80 BPM, menacing and specific, a ballad about a violent act of sabotage Luke ordered along a rival's river boundary, the crime told through the men who carried it out"
+    },
+    {
+      "title": "Sixty Miles of Fence",
+      "description_prompt": "Slow dark country, deep weathered male baritone, acoustic guitar, pedal steel, brushed snare, 66 BPM, meditative and threatening, property-as-mythology, a man who knows every post on eight hundred thousand acres and what each one cost"
+    },
+    {
+      "title": "Before the Senate Came",
+      "description_prompt": "Dark Americana noir, commanding male baritone, acoustic guitar, low electric guitar, pedal steel, 72 BPM, nostalgic for the time before politics complicated everything, the old empire when violence was simpler and the law was just another tool in the drawer"
+    },
+    {
+      "title": "What the Brand Costs",
+      "description_prompt": "Southern gothic country, deep male baritone, heavy stomp groove, acoustic guitar, slide guitar, dark fiddle, 76 BPM, brutal accounting of loyalty and what it extracts from every man who wore the Bently brand, told by someone who survived but paid everything"
+    },
+    {
+      "title": "Patron Saint of Cattle and Crime",
+      "description_prompt": "Cinematic dark country, mythic male baritone, half-time stomp, acoustic guitar, overdriven electric guitar, cinematic low pads, choir swell on the chorus, 70 BPM, western gothic mythology, Luke as a force of nature rather than a man, the last true cattle king"
+    },
+    {
+      "title": "The Last Road Home",
+      "description_prompt": "Dark outlaw country death ballad, weathered gravelly male baritone, acoustic guitar, pedal steel, sparse bass, 65 BPM, final reckoning, Luke in the weeks before his death understanding exactly what he built and what it cost, the empire as a grave he dug for himself"
+    },
+    {
+      "title": "Courthouse Crown",
+      "description_prompt": "Heavy southern gothic rock, commanding male baritone, overdriven electric guitar, stomp percussion, thick bass, pedal steel, 82 BPM, political power corrupted, Luke as governor using the law as a private weapon, empire-as-theater, the courthouse as just another fence line"
+    }
+  ],
+  "sonic_identity": {
+    "vocal_id": "141759638208515"
+  },
+  "visual_identity": {
+    "approved_anchor": "characters/char_001_luke_bently/anchor1.png",
+    "anchor_prompt": "A rugged cinematic western portrait of a weathered cowboy seated on a large rock in a dusty desert landscape at golden hour. He has piercing bright blue eyes, a short scruffy beard, sun-worn skin, sharp cheekbones, and an intense serious gaze. He wears a wide-brim brown cowboy hat, a worn dark brown leather coat with thick tan shearling lining, a dark partially unbuttoned shirt, rugged jeans, a leather belt, and fingerless work gloves covered in dust. Ultra-realistic, cinematic, high-detail, shallow depth of field, 35mm film look, warm earthy tones.",
+    "anchor_negative": "cartoon, anime, illustration, bright colors, smiling, young face, clean hands, modern streetwear, text, watermark, blurry"
+  }
+}

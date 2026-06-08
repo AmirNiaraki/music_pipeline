@@ -1,0 +1,40 @@
+{
+  "name": "Mae Calloway",
+  "description": "An Appalachian widow and mountain singer who buried her husband, watched her hollow empty, and kept singing because song was the only thing left that told the truth. Her music is grief without self-pity: fierce, austere, specific, dignified, and rooted in the mine, the porch, the fiddle, the garden, the church pew, and the cold ground.",
+  "style": {
+    "description": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing."
+  },
+  "songs": [
+    {
+      "title": "What the Mountain Keeps",
+      "description_prompt": "Write a slow Appalachian gothic folk song from Mae Calloway’s perspective about the mountain remembering what people try to bury. Use the hill, hollow, mine shaft, cold ground, porch boards, and the sense that staying is its own form of testimony."
+    },
+    {
+      "title": "Eli’s Fiddle",
+      "description_prompt": "Write a sparse dark folk-country song about Mae’s late husband’s fiddle hanging on the wall after the mine took him. Keep the grief specific and physical: dust on strings, kitchen light, children sleeping, church silence, and music that no longer knows whose hands it belongs to."
+    },
+    {
+      "title": "The Hollow Went Quiet",
+      "description_prompt": "Write a slow mountain ballad about the day the mine stopped and the town began emptying. The chorus should not offer comfort. Use abandoned school windows, closed church doors, garden rows, winter trees, and Mae’s voice as the last sound that refuses to leave."
+    },
+    {
+      "title": "November Garden",
+      "description_prompt": "Write a slow dark-folk song about Mae tending her garden in November after the first hard frost — pulling dead stalks row by row because Eli would have done it in September but the mine took him in October. Her daughter wants her to move to Beckley. Mae refuses. The act of working the ground is grief without sentimentality. End with garlic planted before the freeze — something that won’t come up until spring, planted in spite of everything."
+    },
+    {
+      "title": "The Preacher Left in January",
+      "description_prompt": "Write a slow mountain ballad about Reverend Boyd leaving the hollow’s church in January because the congregation was too small. Mae keeps ringing the bell the Sunday after. The Harmon sisters and old Walt Prichard come briefly, then they leave too. By spring the building is sold, pews go to a buyer from Morgantown. Mae sings alone on Sunday mornings now. The chorus should offer no comfort — austere and final."
+    },
+    {
+      "title": "Cold Ground, Patient Ground",
+      "description_prompt": "Write a hymn-slow Appalachian song about Mae’s relationship with the graveyard at the edge of the hollow — Eli’s grave, her parents’, the babies that didn’t make it. The ground is the most honest thing left. Use the specific physical details of tending graves: clearing brush, straightening stones, the smell of turned earth in October. No resolution — just the fact of continuing."
+    },
+    {
+      "title": "What the Women Know",
+      "description_prompt": "Write a fierce, spare Appalachian dark-folk song from Mae’s perspective about what the women of the hollow have always known — the real story of every mining death, every marriage, every disappearance — while the official versions got written down elsewhere. Not protest music. Older than that. The knowledge that stays in the hands and the body and the song when the words are taken away."
+    }
+  ],
+  "sonic_identity": {
+    "vocal_id": null
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "song_id": "char_003_mae_calloway_song_0003",
+  "character_name": "Mae Calloway",
+  "title": "The Hollow Went Quiet",
+  "source_description_prompt": "Write a slow mountain ballad about the day the mine stopped and the town began emptying. The chorus should not offer comfort. Use abandoned school windows, closed church doors, garden rows, winter trees, and Mae’s voice as the last sound that refuses to leave.",
+  "style_prompt": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing. Song-specific direction: Write a slow mountain ballad about the day the mine stopped and the town began emptying. The chorus should not offer comfort. Use abandoned school windows, closed church doors, garden rows, winter trees, and Mae’s voice as the last sound that refuses to leave. Keep the voice consistent with Mae Calloway.",
+  "lyrics": "[Verse 1]\nThe whistle didn't blow that day\nNo dinner pails came up at two\nSchoolhouse windows held their breath\nWinter trees stood black and blue\n\n[Chorus]\nThe hollow went quiet\nNot peaceful, not kind\nJust a silence with coal dust\nWhere a town left its life\nDon't sing me comfort\nDon't call it all right\nThe hollow went quiet\nAnd I stayed with the night\n\n[Verse 2]\nClosed church doors in the January wind\nGarden rows hard as bone\nWomen standing by the company gate\nLearning how to be alone\n\n[Chorus]\nThe hollow went quiet\nNot peaceful, not kind\nJust a silence with coal dust\nWhere a town left its life\nDon't sing me comfort\nDon't call it all right\nThe hollow went quiet\nAnd I stayed with the night\n\n[Bridge]\nOne by one the porches emptied\nOne by one the mailboxes leaned\nI kept beans in summer dirt\nAnd names where names should be\n\n[Final Verse]\nNow my voice is the last old lamp\nBurning where the road drops low\nI don't sing to bring them back\nI sing so the mountain knows\n\n[Outro]\nThe hollow went quiet\nBut I did not go.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nThe whistle didn't blow that day\nNo dinner pails came up at two\nSchoolhouse windows held their breath\nWinter trees stood black and blue\n\n[Chorus]\nThe hollow went quiet\nNot peaceful, not kind\nJust a silence with coal dust\nWhere a town left its life\nDon't sing me comfort\nDon't call it all right\nThe hollow went quiet\nAnd I stayed with the night\n\n[Verse 2]\nClosed church doors in the January wind\nGarden rows hard as bone\nWomen standing by the company gate\nLearning how to be alone\n\n[Chorus]\nThe hollow went quiet\nNot peaceful, not kind\nJust a silence with coal dust\nWhere a town left its life\nDon't sing me comfort\nDon't call it all right\nThe hollow went quiet\nAnd I stayed with the night\n\n[Bridge]\nOne by one the porches emptied\nOne by one the mailboxes leaned\nI kept beans in summer dirt\nAnd names where names should be\n\n[Final Verse]\nNow my voice is the last old lamp\nBurning where the road drops low\nI don't sing to bring them back\nI sing so the mountain knows\n\n[Outro]\nThe hollow went quiet\nBut I did not go.",
+      "prompt": "Appalachian gothic country / dark folk. Strong weathered female contralto, mid-50s feel, clear and grounded rather than commercially pretty. Very slow to slow hymn-paced tempo, around 58-74 BPM, with deliberate silence between lines. Raw acoustic production: fingerpicked open-tuning guitar, dark sustained fiddle, upright bass, mountain dulcimer, sparse hand percussion, occasional unaccompanied vocal sections, natural cabin or church reverb. Mood: grieving, fierce, austere, haunted, dignified, unforgiving. Avoid pop-country, stadium drums, gospel-triumph resolution, romantic redemption, digital polish, horror-movie exaggeration, or sentimental poverty framing. Song-specific direction: Write a slow mountain ballad about the day the mine stopped and the town began emptying. The chorus should not offer comfort. Use abandoned school windows, closed church doors, garden rows, winter trees, and Mae’s voice as the last sound that refuses to leave. Keep the voice consistent with Mae Calloway.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_003_mae_calloway/songs/song_0003_the_hollow_went_quiet.json",
+    "lyrics_txt": "characters/char_003_mae_calloway/songs/song_0003_the_hollow_went_quiet_lyrics.txt",
+    "candidates_dir": "characters/char_003_mae_calloway/songs/song_0003_the_hollow_went_quiet_candidates/",
+    "accepted_audio": "characters/char_003_mae_calloway/songs/song_0003_the_hollow_went_quiet_accepted.mp3",
+    "final_video": "characters/char_003_mae_calloway/songs/song_0003_the_hollow_went_quiet_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ]
+}

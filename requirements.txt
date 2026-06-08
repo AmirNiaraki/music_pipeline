@@ -1,0 +1,24 @@
+# Music pipeline requirements
+# Install inside the Docker container:  pip install -r requirements.txt
+# Or in the local venv:  source venv/bin/activate && pip install -r requirements.txt
+
+# Audio
+librosa>=0.11.0
+pydub>=0.25.0
+mutagen>=1.47.0      # fast MP3/FLAC/WAV duration without decoding audio
+soundfile>=0.13.0
+
+# Image processing
+Pillow>=12.0.0
+numpy>=1.26.0
+
+# Video
+imageio>=2.37.0
+imageio-ffmpeg>=0.6.0   # bundles a static ffmpeg binary (v7)
+
+# Utilities
+tqdm>=4.67.0
+
+# Optional (for future beat-synced subtitle alignment)
+# openai-whisper   # Whisper ASR for forced lyric alignment
+# whisperx         # WhisperX for word-level timestamps

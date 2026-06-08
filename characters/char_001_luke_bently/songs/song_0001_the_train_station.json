@@ -1,0 +1,44 @@
+{
+  "song_id": "char_001_luke_bently_song_0001",
+  "character_name": "Luke Bently",
+  "title": "The Train Station",
+  "source_description_prompt": "Write a dark outlaw-country song about Luke Bently and the whispered place beyond the border where the ranch sends its ghosts. Make it mythic and consequence-focused, not procedural. Use dust, cliffs, headlights, branded men, cattle bones, and the feeling that no one leaves the ranch clean.",
+  "style_prompt": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals. Song-specific direction: Write a dark outlaw-country song about Luke Bently and the whispered place beyond the border where the ranch sends its ghosts. Make it mythic and consequence-focused, not procedural. Use dust, cliffs, headlights, branded men, cattle bones, and the feeling that no one leaves the ranch clean. Keep the voice consistent with Luke Bently.",
+  "lyrics": "[Verse 1]\nHeadlights crawl where the county line breaks\nDust on the hood like a funeral veil\nMen in the back with their hats pulled low\nCounting old sins by the bend in the trail\n\n[Pre-Chorus]\nA brand on the wrist and a debt in the bone\nA prayer said soft where the wind don't stay\nEverybody knows but nobody names\nThe cliff where the bad news gets carried away\n\n[Chorus]\nDown by the train station, no whistle, no rail\nJust cattle bones shining in the moonlight pale\nLand don't forgive and the blood don't dry\nNo one leaves the ranch clean, no one asks why\n\n[Verse 2]\nLuke never spoke when the engines went cold\nLeather gloves folded on the governor's chair\nHe built him a kingdom from fence posts and fear\nAnd every fence line had a ghost standing there\n\n[Bridge]\nSome men get saved, some men get owned\nSome men learn silence is safer than stone\nThe river keeps moving, the ravens keep score\nAnd the road comes back with less than before\n\n[Final Chorus]\nDown by the train station, no whistle, no rail\nJust cattle bones shining in the moonlight pale\nLand don't forgive and the blood don't dry\nNo one leaves the ranch clean, no one asks why\n\n[Outro]\nIf you hear tires on gravel after midnight rain\nSay a prayer for the dust, then forget the name.",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nHeadlights crawl where the county line breaks\nDust on the hood like a funeral veil\nMen in the back with their hats pulled low\nCounting old sins by the bend in the trail\n\n[Pre-Chorus]\nA brand on the wrist and a debt in the bone\nA prayer said soft where the wind don't stay\nEverybody knows but nobody names\nThe cliff where the bad news gets carried away\n\n[Chorus]\nDown by the train station, no whistle, no rail\nJust cattle bones shining in the moonlight pale\nLand don't forgive and the blood don't dry\nNo one leaves the ranch clean, no one asks why\n\n[Verse 2]\nLuke never spoke when the engines went cold\nLeather gloves folded on the governor's chair\nHe built him a kingdom from fence posts and fear\nAnd every fence line had a ghost standing there\n\n[Bridge]\nSome men get saved, some men get owned\nSome men learn silence is safer than stone\nThe river keeps moving, the ravens keep score\nAnd the road comes back with less than before\n\n[Final Chorus]\nDown by the train station, no whistle, no rail\nJust cattle bones shining in the moonlight pale\nLand don't forgive and the blood don't dry\nNo one leaves the ranch clean, no one asks why\n\n[Outro]\nIf you hear tires on gravel after midnight rain\nSay a prayer for the dust, then forget the name.",
+      "prompt": "Dark outlaw country and southern gothic country-rock. Deep gritty male baritone, late-50s-to-70s feel, controlled and intimidating, with slow spoken-sung verses and larger tragic choruses. Heavy half-time stomp groove around 70-82 BPM, deep kick, stomps/claps, acoustic guitar, low overdriven electric guitar, slide guitar accents, pedal steel or dark fiddle, thick bass, cinematic low pads. Mood: grim, dusty, vengeful, patriarchal, haunted, mythic. Avoid bright pop-country, comedy cowboy tone, polished Nashville party sound, trap drums, or youthful clean vocals. Song-specific direction: Write a dark outlaw-country song about Luke Bently and the whispered place beyond the border where the ranch sends its ghosts. Make it mythic and consequence-focused, not procedural. Use dust, cliffs, headlights, branded men, cattle bones, and the feeling that no one leaves the ranch clean. Keep the voice consistent with Luke Bently.",
+      "vocal_id": "<set_character_vocal_id_here>",
+      "reference_id": "<optional_character_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Set or create character vocal_id from an original approved voice sample.",
+    "step_2": "Send lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate several candidates and save them under candidates/.",
+    "step_4": "Pick accepted.wav/mp3 based on voice consistency and song quality.",
+    "step_5": "Optionally stem the accepted song and compare the vocal to the character reference.",
+    "step_6": "Create lyric video using the character visual style and this song lyrics file."
+  },
+  "paths": {
+    "song_json": "characters/char_001_luke_bently/songs/song_0001_the_train_station.json",
+    "lyrics_txt": "characters/char_001_luke_bently/songs/song_0001_the_train_station_lyrics.txt",
+    "candidates_dir": "characters/char_001_luke_bently/songs/song_0001_the_train_station_candidates/",
+    "accepted_audio": "characters/char_001_luke_bently/songs/song_0001_the_train_station_accepted.mp3",
+    "final_video": "characters/char_001_luke_bently/songs/song_0001_the_train_station_final.mp4"
+  },
+  "qa_checklist": [
+    "Voice still sounds like the same fictional character.",
+    "Genre matches the character style.",
+    "Lyrics match the song prompt.",
+    "No real artist imitation or copyrighted melody copying.",
+    "Chorus/hook is strong enough to publish."
+  ],
+  "score": 7,
+  "scene_prompt": "A desolate desert train station at midnight — rotting wooden platform, crumbling station house, no rails remaining. A single truck's headlights illuminate a dust column on a dirt road leading into darkness. Scattered cattle bones near the old tracks. Full moon above. No people visible. Cinematic ultra-wide 16:9, dark outlaw country aesthetic, grain, deep shadow."
+}

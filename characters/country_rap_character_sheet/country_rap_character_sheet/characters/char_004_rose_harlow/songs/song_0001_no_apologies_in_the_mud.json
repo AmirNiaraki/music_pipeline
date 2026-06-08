@@ -1,0 +1,42 @@
+{
+  "song_id": "song_0001_no_apologies_in_the_mud",
+  "character_name": "Rose Harlow",
+  "title": "No Apologies in the Mud",
+  "description_prompt": "A hard-hitting dark country rap anthem about Rose refusing to apologize for surviving rough roads, dirty deals, and people who underestimated her. The song should feel like boots in the mud, bass in the chest, and a woman walking away from judgment with total confidence.",
+  "style_prompt": "Outlaw country rap, dark country, heavy 808 bass, trap beat, brooding acoustic guitar, slide guitar accents, aggressive rhythmic female vocal flow in verses, gritty melodic chorus, unapologetic, hard-hitting, cinematic southern gothic production, stomp percussion, dirty bass, polished heavy mix.",
+  "lyrics": "[Verse 1]\nI came up where the county line bends\nWhere the rain turns red on the boots of your friends\nMama said, girl, keep your name real clean\nBut the world don't spare no small-town queen\n\nI got gravel in my voice, got smoke in my lungs\nGot a hymn half-broke on the tip of my tongue\nThey said bow down, learn your place\nI spit dust back in a judgment face\n\n[Pre-Chorus]\nLet the church bells ring, let the rumors run\nI made my peace with the setting sun\n\n[Chorus]\nNo apologies in the mud\nNo white flag, no washed-up blood\nI been dragged through the rain and I still stood up\nWith a black dress torn and a pickup thump\nNo apologies, no sweet amen\nI won't break for the likes of them\nI got fire in my chest and my name in the flood\nNo apologies in the mud\n\n[Verse 2]\n808 hit like a boot on pine\nSlide guitar crying on a crooked line\nGot a backroad crown and a sinner's grin\nLet the bass kick holes where the lies walked in\n\nI don't talk soft, I don't move scared\nI been counted out by men who weren't there\nNow they all look up when the night gets loud\nRose Harlow coming through a thundercloud\n\n[Bridge]\nIf they wanted me quiet, they should've never made me strong\nIf they wanted me gone, they waited too long\n\n[Final Chorus]\nNo apologies in the mud\nNo white flag, no washed-up blood\nI been dragged through the rain and I still stood up\nWith a black dress torn and a pickup thump\nNo apologies, no sweet amen\nI won't break for the likes of them\nI got fire in my chest and my name in the flood\nNo apologies in the mud\n\n[Outro]\nLet the road keep talking, let the thunder judge\nI was born with no apologies in the mud\n",
+  "mureka": {
+    "status": "ready_for_generation",
+    "vocal_id": null,
+    "reference_id": null,
+    "generation_count_recommended": 4,
+    "payload_template": {
+      "lyrics": "[Verse 1]\nI came up where the county line bends\nWhere the rain turns red on the boots of your friends\nMama said, girl, keep your name real clean\nBut the world don't spare no small-town queen\n\nI got gravel in my voice, got smoke in my lungs\nGot a hymn half-broke on the tip of my tongue\nThey said bow down, learn your place\nI spit dust back in a judgment face\n\n[Pre-Chorus]\nLet the church bells ring, let the rumors run\nI made my peace with the setting sun\n\n[Chorus]\nNo apologies in the mud\nNo white flag, no washed-up blood\nI been dragged through the rain and I still stood up\nWith a black dress torn and a pickup thump\nNo apologies, no sweet amen\nI won't break for the likes of them\nI got fire in my chest and my name in the flood\nNo apologies in the mud\n\n[Verse 2]\n808 hit like a boot on pine\nSlide guitar crying on a crooked line\nGot a backroad crown and a sinner's grin\nLet the bass kick holes where the lies walked in\n\nI don't talk soft, I don't move scared\nI been counted out by men who weren't there\nNow they all look up when the night gets loud\nRose Harlow coming through a thundercloud\n\n[Bridge]\nIf they wanted me quiet, they should've never made me strong\nIf they wanted me gone, they waited too long\n\n[Final Chorus]\nNo apologies in the mud\nNo white flag, no washed-up blood\nI been dragged through the rain and I still stood up\nWith a black dress torn and a pickup thump\nNo apologies, no sweet amen\nI won't break for the likes of them\nI got fire in my chest and my name in the flood\nNo apologies in the mud\n\n[Outro]\nLet the road keep talking, let the thunder judge\nI was born with no apologies in the mud\n",
+      "prompt": "Outlaw country rap, dark country, heavy 808 bass, trap beat, brooding acoustic guitar, slide guitar accents, aggressive rhythmic female vocal flow in verses, gritty melodic chorus, unapologetic, hard-hitting, cinematic southern gothic production, stomp percussion, dirty bass, polished heavy mix.",
+      "vocal_id": "<set_rose_harlow_vocal_id_here>",
+      "reference_id": "<optional_reference_id_here>"
+    }
+  },
+  "pipeline": {
+    "step_1": "Create or select Rose Harlow's vocal_id from an original legally usable female country-rap vocal sample.",
+    "step_2": "Send this song JSON's lyrics + style_prompt + vocal_id to Mureka.",
+    "step_3": "Generate 4 candidates and save them in the candidates directory.",
+    "step_4": "Choose the take with the most consistent bold, raspy, fearless female voice.",
+    "step_5": "Save accepted audio and update accepted_audio path.",
+    "step_6": "Use the final lyrics and accepted audio to generate a lyric video."
+  },
+  "paths": {
+    "song_json": "characters/char_004_rose_harlow/songs/song_0001_no_apologies_in_the_mud.json",
+    "candidates_dir": "characters/char_004_rose_harlow/songs/song_0001_no_apologies_in_the_mud_candidates/",
+    "accepted_audio": "characters/char_004_rose_harlow/songs/song_0001_no_apologies_in_the_mud_accepted.mp3",
+    "final_video": "characters/char_004_rose_harlow/songs/song_0001_no_apologies_in_the_mud_final.mp4"
+  },
+  "qa_checklist": [
+    "Female vocal sounds bold, raspy, confident, and consistent with Rose Harlow.",
+    "Verses have rhythmic aggressive country-rap delivery.",
+    "Hook is gritty, melodic, memorable, and powerful.",
+    "Production includes 808 bass/trap percussion plus dark country guitars.",
+    "Mood stays rebellious, cinematic, and unapologetic.",
+    "Avoids pop sweetness, comedy-country, and clean Nashville gloss."
+  ]
+}

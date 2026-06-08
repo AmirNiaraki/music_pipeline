@@ -1,0 +1,28 @@
+{
+  "name": "Rose Harlow",
+  "description": "Rose Harlow is a Texas roadhouse singer who once ran with outlaws and has spent fifteen years forging a life she never thought possible. Her music is a blend of torch song and hardscrabble country noir, capturing the essence of a woman who is both beautiful and dangerous. She has been both deceived and deceptive, and her voice carries the weight of someone still deciding whether to stay or go. Her songs evoke the ambiance of smoke and whiskey in dimly lit bars, the hidden threat of a loaded pistol in a handbag, and the bittersweet sentiment of a love letter written but never sent.",
+  "style": {
+    "description": "Country noir with torch song elements, deep female vocal with a smoky texture, 70-90 BPM, guitar, piano, harmonica, upright bass, mood is wistful and gritty, avoids modern pop and electronic sounds."
+  },
+  "songs": [
+    {
+      "title": "Whiskey and Ashes",
+      "description_prompt": "A reflection on past lovers viewed through the haze of cigarette smoke and whiskey glasses. Rose sits alone at a dimly lit bar, contemplating the ghosts of her past and the intoxicating mix of love and regret that haunts her."
+    },
+    {
+      "title": "Loaded and Waiting",
+      "description_prompt": "Set in the parking lot of a dusty Texas bar, this song explores the tension of a woman ready to leave everything behind yet tethered by the ties of love and loyalty. Visualize the weight of a pistol in her handbag as she decides her next move."
+    },
+    {
+      "title": "Letters in the Wind",
+      "description_prompt": "A song about unspoken words and unsent letters, imagined as pages torn from a notebook and scattered by the wind. Rose's longing and unresolved feelings are woven into the landscape of a deserted highway at twilight."
+    },
+    {
+      "title": "I Don't Give a Fuck",
+      "description_prompt": "Cinematic dark country, modern heavy beats, dark trap rap, southern gothic, fast rhythmic vocal delivery, raspy and bold, heavy bassline, swampy guitar licks, defiant, no apologies, stadium-ready mix"
+    }
+  ],
+  "sonic_identity": {
+    "vocal_id": null
+  }
+}
